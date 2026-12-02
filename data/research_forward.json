@@ -48,59 +48,59 @@
  },
  "books": {
   "individual": {
-   "cash": 87394.92653679001,
-   "positions": [],
+   "cash": 77028.59053679001,
+   "positions": [
+    {
+     "code": "3167",
+     "name": "大量",
+     "group": "其他",
+     "shares": 16,
+     "entry": 646.0,
+     "entry_cash": 10366.336,
+     "entry_date": "2026-12-02",
+     "held": 1,
+     "planned_risk": 414.6534,
+     "stop_pct": 3.0,
+     "target1": 671.2659299218977,
+     "stop": 632.2361679633495,
+     "exit_pending": "淨利觸發",
+     "trigger_date": "2026-12-02"
+    }
+   ],
    "pending": [
     {
      "code": "6442",
      "name": "光聖",
      "group": "其他",
-     "signal_date": "2026-11-30",
+     "signal_date": "2026-12-02",
      "entry_plan": {
       "available": true,
-      "reference_price": 1040.0,
-      "ma20": 1033.35,
-      "max_fill_price": 1060.8,
-      "max_open_price": 1059.7402597402597,
+      "reference_price": 1140.0,
+      "ma20": 1033.85,
+      "max_fill_price": 1116.558,
+      "max_open_price": 1115.4425574425575,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      },
      "entry_approved": true,
-     "published_at": "2026-12-01T09:00:28.021410+08:00"
-    },
-    {
-     "code": "3167",
-     "name": "大量",
-     "group": "其他",
-     "signal_date": "2026-11-30",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 644.0,
-      "ma20": 701.05,
-      "max_fill_price": 656.88,
-      "max_open_price": 656.2237762237763,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-01T09:00:28.021410+08:00"
+     "published_at": "2026-12-02T18:05:00.050813+08:00"
     },
     {
      "code": "2383",
      "name": "台光電",
      "group": "其他",
-     "signal_date": "2026-12-01",
+     "signal_date": "2026-12-02",
      "entry_plan": {
       "available": true,
       "reference_price": 4150.0,
-      "ma20": 3784.0,
-      "max_fill_price": 4086.7200000000003,
-      "max_open_price": 4082.6373626373634,
+      "ma20": 3763.75,
+      "max_fill_price": 4064.8500000000004,
+      "max_open_price": 4060.7892107892117,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      },
      "entry_approved": true,
-     "published_at": "2026-12-01T18:22:56.845702+08:00"
+     "published_at": "2026-12-02T18:05:00.050813+08:00"
     }
    ],
    "trades": [
@@ -855,10 +855,15 @@
      "date": "2026-12-01",
      "equity": 87394.9265,
      "index": 41119.55
+    },
+    {
+     "date": "2026-12-02",
+     "equity": 88291.3125,
+     "index": 41252.01171875
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1074,6 +1079,36 @@
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      }
+    },
+    {
+     "code": "6442",
+     "date": "2026-12-02",
+     "reason": "超過進場上限，不追價",
+     "open": 1130.0,
+     "entry_plan": {
+      "available": true,
+      "reference_price": 1040.0,
+      "ma20": 1033.35,
+      "max_fill_price": 1060.8,
+      "max_open_price": 1059.7402597402597,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     }
+    },
+    {
+     "code": "2383",
+     "date": "2026-12-02",
+     "reason": "超過進場上限，不追價",
+     "open": 4360.0,
+     "entry_plan": {
+      "available": true,
+      "reference_price": 4150.0,
+      "ma20": 3784.0,
+      "max_fill_price": 4086.7200000000003,
+      "max_open_price": 4082.6373626373634,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     }
     }
    ]
   },
@@ -1088,7 +1123,7 @@
      "entry": 30.11,
      "entry_cash": 11232.12092,
      "entry_date": "2026-11-25",
-     "held": 5,
+     "held": 6,
      "planned_risk": 449.2848,
      "stop_pct": 3.0,
      "target1": 31.215853576245152,
@@ -1102,7 +1137,7 @@
      "entry": 79.2,
      "entry_cash": 11198.367199999999,
      "entry_date": "2026-11-26",
-     "held": 4,
+     "held": 5,
      "planned_risk": 447.9347,
      "stop_pct": 3.0,
      "target1": 82.2743699189775,
@@ -1116,7 +1151,7 @@
      "entry": 253.5,
      "entry_cash": 11185.153999999999,
      "entry_date": "2026-11-27",
-     "held": 3,
+     "held": 4,
      "planned_risk": 447.4062,
      "stop_pct": 3.0,
      "target1": 263.3414078800237,
@@ -1696,10 +1731,15 @@
      "date": "2026-12-01",
      "equity": 89658.1717,
      "index": 41119.55
+    },
+    {
+     "date": "2026-12-02",
+     "equity": 89658.1717,
+     "index": 41252.01171875
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1864,7 +1904,7 @@
      "entry": 76.3,
      "entry_cash": 10941.810899999999,
      "entry_date": "2026-11-24",
-     "held": 6,
+     "held": 7,
      "planned_risk": 437.6724,
      "stop_pct": 3.0,
      "target1": 79.26834064146,
@@ -1878,7 +1918,7 @@
      "entry": 30.11,
      "entry_cash": 11051.28026,
      "entry_date": "2026-11-25",
-     "held": 5,
+     "held": 6,
      "planned_risk": 442.0512,
      "stop_pct": 3.0,
      "target1": 31.217646336775847,
@@ -1892,7 +1932,7 @@
      "entry": 253.5,
      "entry_cash": 10931.4005,
      "entry_date": "2026-11-27",
-     "held": 3,
+     "held": 4,
      "planned_risk": 437.256,
      "stop_pct": 3.0,
      "target1": 263.36295276872823,
@@ -2472,10 +2512,15 @@
      "date": "2026-12-01",
      "equity": 88636.6272,
      "index": 41119.55
+    },
+    {
+     "date": "2026-12-02",
+     "equity": 88636.6272,
+     "index": 41252.01171875
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2600,7 +2645,7 @@
    ]
   },
   "overseas": {
-   "cash": 65513.95537695009,
+   "cash": 54693.966176950096,
    "positions": [
     {
      "code": "2912",
@@ -2610,7 +2655,7 @@
      "entry": 202.5,
      "entry_cash": 10763.2325,
      "entry_date": "2026-11-25",
-     "held": 5,
+     "held": 6,
      "planned_risk": 430.5293,
      "stop_pct": 3.0,
      "target1": 210.39054373917455,
@@ -2624,32 +2669,30 @@
      "entry": 79.2,
      "entry_cash": 10960.529599999998,
      "entry_date": "2026-11-26",
-     "held": 4,
+     "held": 5,
      "planned_risk": 438.4212,
      "stop_pct": 3.0,
      "target1": 82.28065467528783,
      "stop": 77.49608309048948
-    }
-   ],
-   "pending": [
+    },
     {
      "code": "2615",
      "name": "萬海",
      "group": "航運",
-     "signal_date": "2026-12-01",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 101.0,
-      "ma20": 104.80999999999999,
-      "max_fill_price": 103.02,
-      "max_open_price": 102.91708291708292,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-01T18:22:56.845702+08:00"
+     "shares": 111,
+     "entry": 97.2,
+     "entry_cash": 10819.989199999998,
+     "entry_date": "2026-12-02",
+     "held": 1,
+     "planned_risk": 432.7996,
+     "stop_pct": 3.0,
+     "target1": 100.98552089277416,
+     "stop": 95.11340724370804,
+     "exit_pending": "淨利觸發",
+     "trigger_date": "2026-12-02"
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "2317",
@@ -3362,10 +3405,15 @@
      "date": "2026-12-01",
      "equity": 86896.0875,
      "index": 41119.55
+    },
+    {
+     "date": "2026-12-02",
+     "equity": 87222.2879,
+     "index": 41252.01171875
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
