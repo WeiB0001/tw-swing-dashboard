@@ -47,12 +47,12 @@
       "bootstrap_block_days": 10,
       "bootstrap_reps": 500
     },
-    "generated_at": "2026-12-02 18:05",
-    "generated_iso": "2026-12-02T18:05:00+08:00",
-    "trade_date": "2026-12-02",
+    "generated_at": "2026-12-03 01:14",
+    "generated_iso": "2026-12-03T01:14:19+08:00",
+    "trade_date": "2026-12-03",
     "run_type": "close",
-    "close_run_at": "2026-12-02 18:05",
-    "ranked_at": "2026-12-02 18:05:00",
+    "close_run_at": "2026-12-03 01:14",
+    "ranked_at": "2026-12-03 01:14:19",
     "applies_to": "2026-12-03",
     "premarket_at": null,
     "data_date": "2026-12-02",
@@ -70,50 +70,50 @@
   },
   "index": {
     "date": "2026-12-02",
-    "close": 41252.01171875,
-    "change": -288.02734375,
-    "chg_pct": -0.6933728283611914,
+    "close": NaN,
+    "change": NaN,
+    "chg_pct": NaN,
     "source": "yfinance ^TWII"
   },
   "us": {
     "last_night": [
       {
         "label": "那斯達克",
-        "chg_pct": 1.31,
-        "date": "2026-12-01"
+        "chg_pct": -0.6,
+        "date": "2026-12-02"
       },
       {
         "label": "費城半導體",
-        "chg_pct": 4.71,
-        "date": "2026-12-01"
+        "chg_pct": -2.32,
+        "date": "2026-12-02"
       },
       {
         "label": "S&P 500",
-        "chg_pct": 0.81,
-        "date": "2026-12-01"
+        "chg_pct": -0.01,
+        "date": "2026-12-02"
       },
       {
         "label": "道瓊",
-        "chg_pct": 0.22,
-        "date": "2026-12-01"
+        "chg_pct": 0.71,
+        "date": "2026-12-02"
       }
     ],
     "futures": [
       {
         "label": "那斯達克期貨",
-        "chg_pct": -1.03
+        "chg_pct": -0.67
       },
       {
         "label": "S&P 500 期貨",
-        "chg_pct": -0.29
+        "chg_pct": -0.05
       }
     ],
     "forecast": {
       "available": true,
-      "point": -0.56,
-      "low": -2.22,
-      "high": 1.1,
-      "basis": "以那斯達克期貨 -1.03% 代入",
+      "point": -0.34,
+      "low": -2.0,
+      "high": 1.32,
+      "basis": "以那斯達克期貨 -0.67% 代入",
       "r2": 0.352,
       "samples": 250
     },
@@ -362,7 +362,7 @@
     "initial": 100000.0,
     "equity": 100000.0,
     "total_return": 0.0,
-    "benchmark_return": -17.02,
+    "benchmark_return": -100.0,
     "trades": 0,
     "win_rate": null,
     "profit_factor": null,
@@ -490,7 +490,7 @@
         "initial": 100000.0,
         "equity": 88291.31,
         "total_return": -11.71,
-        "benchmark_return": -17.02,
+        "benchmark_return": -100.0,
         "trades": 28,
         "win_rate": 32.1,
         "profit_factor": 0.41,
@@ -677,7 +677,7 @@
         "initial": 100000.0,
         "equity": 89658.17,
         "total_return": -10.34,
-        "benchmark_return": -17.02,
+        "benchmark_return": -100.0,
         "trades": 19,
         "win_rate": 26.3,
         "profit_factor": 0.15,
@@ -880,7 +880,7 @@
         "initial": 100000.0,
         "equity": 88636.63,
         "total_return": -11.36,
-        "benchmark_return": -17.02,
+        "benchmark_return": -100.0,
         "trades": 19,
         "win_rate": 15.8,
         "profit_factor": 0.09,
@@ -1083,7 +1083,7 @@
         "initial": 100000.0,
         "equity": 87222.29,
         "total_return": -12.78,
-        "benchmark_return": -17.02,
+        "benchmark_return": -100.0,
         "trades": 26,
         "win_rate": 23.1,
         "profit_factor": 0.19,
