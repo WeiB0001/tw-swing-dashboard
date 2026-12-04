@@ -47,12 +47,12 @@
       "bootstrap_block_days": 10,
       "bootstrap_reps": 500
     },
-    "generated_at": "2026-12-04 18:54",
-    "generated_iso": "2026-12-04T18:54:59+08:00",
-    "trade_date": "2026-12-04",
+    "generated_at": "2026-12-05 04:17",
+    "generated_iso": "2026-12-05T04:17:42+08:00",
+    "trade_date": "2026-12-05",
     "run_type": "close",
-    "close_run_at": "2026-12-04 18:54",
-    "ranked_at": "2026-12-04 18:54:59",
+    "close_run_at": "2026-12-05 04:17",
+    "ranked_at": "2026-12-05 04:17:42",
     "applies_to": "2026-12-07",
     "premarket_at": null,
     "data_date": "2026-12-04",
@@ -79,41 +79,41 @@
     "last_night": [
       {
         "label": "那斯達克",
-        "chg_pct": 0.34,
-        "date": "2026-12-03"
+        "chg_pct": -2.53,
+        "date": "2026-12-04"
       },
       {
         "label": "費城半導體",
-        "chg_pct": 3.9,
-        "date": "2026-12-03"
+        "chg_pct": -5.8,
+        "date": "2026-12-04"
       },
       {
         "label": "S&P 500",
-        "chg_pct": 0.06,
-        "date": "2026-12-03"
+        "chg_pct": -1.57,
+        "date": "2026-12-04"
       },
       {
         "label": "道瓊",
-        "chg_pct": -0.2,
-        "date": "2026-12-03"
+        "chg_pct": -0.79,
+        "date": "2026-12-04"
       }
     ],
     "futures": [
       {
         "label": "那斯達克期貨",
-        "chg_pct": -1.88
+        "chg_pct": -2.76
       },
       {
         "label": "S&P 500 期貨",
-        "chg_pct": -0.73
+        "chg_pct": -1.67
       }
     ],
     "forecast": {
       "available": true,
-      "point": -1.11,
-      "low": -2.77,
-      "high": 0.56,
-      "basis": "以那斯達克期貨 -1.88% 代入",
+      "point": -1.66,
+      "low": -3.33,
+      "high": 0.01,
+      "basis": "以那斯達克期貨 -2.76% 代入",
       "r2": 0.346,
       "samples": 250
     },
