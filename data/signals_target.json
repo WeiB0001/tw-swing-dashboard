@@ -6601,7 +6601,7 @@
   },
   {
    "date": "2026-12-04",
-   "regime": "sideways",
+   "regime": "bear",
    "entries": [
     {
      "symbol": "2890",
@@ -6610,7 +6610,7 @@
      "ref_price": 40.0,
      "score": 64.9,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "3167",
@@ -6619,7 +6619,7 @@
      "ref_price": 711.0,
      "score": 58.3,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "2393",
@@ -6628,7 +6628,7 @@
      "ref_price": 60.7,
      "score": 59.9,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "6451",
@@ -6637,7 +6637,7 @@
      "ref_price": 240.0,
      "score": 61.6,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "2609",
@@ -6646,7 +6646,7 @@
      "ref_price": 57.7,
      "score": 58.2,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "3026",
@@ -6655,7 +6655,7 @@
      "ref_price": 466.0,
      "score": 61.7,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "2449",
@@ -6664,7 +6664,7 @@
      "ref_price": 201.0,
      "score": 56.6,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "2049",
@@ -6673,7 +6673,7 @@
      "ref_price": 309.0,
      "score": 55.0,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "2344",
@@ -6682,7 +6682,7 @@
      "ref_price": 118.0,
      "score": 58.5,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "00891",
@@ -6691,7 +6691,7 @@
      "ref_price": 29.02,
      "score": 60.4,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "2337",
@@ -6700,7 +6700,7 @@
      "ref_price": 71.8,
      "score": 60.4,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "3481",
@@ -6709,7 +6709,7 @@
      "ref_price": 35.75,
      "score": 60.4,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "1802",
@@ -6718,7 +6718,7 @@
      "ref_price": 66.2,
      "score": 58.0,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "3532",
@@ -6727,7 +6727,7 @@
      "ref_price": 205.0,
      "score": 57.8,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "006208",
@@ -6736,7 +6736,7 @@
      "ref_price": 217.3,
      "score": 58.7,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "2059",
@@ -6745,7 +6745,7 @@
      "ref_price": 7210.0,
      "score": 57.4,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "00922",
@@ -6754,7 +6754,7 @@
      "ref_price": 34.86,
      "score": 56.5,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     },
     {
      "symbol": "4906",
@@ -6763,7 +6763,7 @@
      "ref_price": 31.9,
      "score": 57.1,
      "pattern": "區間整理",
-     "regime": "sideways"
+     "regime": "bear"
     }
    ]
   }
