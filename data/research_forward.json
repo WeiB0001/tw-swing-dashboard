@@ -48,58 +48,59 @@
  },
  "books": {
   "individual": {
-   "cash": 66666.77857779001,
+   "cash": 76794.21692079,
    "positions": [
-    {
-     "code": "2458",
-     "name": "義隆",
-     "group": "半導體",
-     "shares": 101,
-     "entry": 109.5,
-     "entry_cash": 11090.559499999998,
-     "entry_date": "2026-12-04",
-     "held": 1,
-     "planned_risk": 443.6224,
-     "stop_pct": 3.0,
-     "target1": 113.75444170150068,
-     "stop": 107.13955079442628,
-     "exit_pending": "風險停損",
-     "trigger_date": "2026-12-04"
-    },
-    {
-     "code": "6257",
-     "name": "矽格",
-     "group": "其他",
-     "shares": 65,
-     "entry": 169.0,
-     "entry_cash": 11015.984999999999,
-     "entry_date": "2026-12-04",
-     "held": 1,
-     "planned_risk": 440.6394,
-     "stop_pct": 3.0,
-     "target1": 175.5704404350342,
-     "stop": 165.36103189062064,
-     "exit_pending": "風險停損",
-     "trigger_date": "2026-12-04"
-    }
-   ],
-   "pending": [
     {
      "code": "6442",
      "name": "光聖",
      "group": "其他",
-     "signal_date": "2026-12-04",
+     "shares": 10,
+     "entry": 1050.0,
+     "entry_cash": 10530.5,
+     "entry_date": "2026-12-07",
+     "held": 1,
+     "planned_risk": 421.22,
+     "stop_pct": 3.0,
+     "target1": 1091.0022359370407,
+     "stop": 1027.5656800230522,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-07"
+    }
+   ],
+   "pending": [
+    {
+     "code": "3167",
+     "name": "大量",
+     "group": "其他",
+     "signal_date": "2026-12-07",
      "entry_plan": {
       "available": true,
-      "reference_price": 1115.0,
-      "ma20": 1043.6,
-      "max_fill_price": 1127.088,
-      "max_open_price": 1125.962037962038,
+      "reference_price": 640.0,
+      "ma20": 679.45,
+      "max_fill_price": 652.8,
+      "max_open_price": 652.1478521478522,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      },
      "entry_approved": true,
-     "published_at": "2026-12-04T18:54:59.525789+08:00"
+     "published_at": "2026-12-08T09:14:36.100303+08:00"
+    },
+    {
+     "code": "3665",
+     "name": "貿聯-KY",
+     "group": "其他",
+     "signal_date": "2026-12-07",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 1500.0,
+      "ma20": 1585.75,
+      "max_fill_price": 1530.0,
+      "max_open_price": 1528.4715284715287,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-08T09:14:36.100303+08:00"
     }
    ],
    "trades": [
@@ -702,6 +703,46 @@
      "delayed_days": 0,
      "planned_risk": 398.9978,
      "trigger_date": "2026-12-03"
+    },
+    {
+     "code": "2458",
+     "name": "義隆",
+     "entry_date": "2026-12-04",
+     "exit_date": "2026-12-07",
+     "entry": 109.5,
+     "exit": 106.0,
+     "shares": 101,
+     "entry_cash": 11090.559499999998,
+     "exit_cash": 10643.208118,
+     "net_pct": -4.033623,
+     "pnl": -447.351382,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 2,
+     "delayed_days": 0,
+     "planned_risk": 443.6224,
+     "trigger_date": "2026-12-04"
+    },
+    {
+     "code": "6257",
+     "name": "矽格",
+     "entry_date": "2026-12-04",
+     "exit_date": "2026-12-07",
+     "entry": 169.0,
+     "exit": 155.0,
+     "shares": 65,
+     "entry_cash": 11015.984999999999,
+     "exit_cash": 10014.730225,
+     "net_pct": -9.089108,
+     "pnl": -1001.254775,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 2,
+     "delayed_days": 0,
+     "planned_risk": 440.6394,
+     "trigger_date": "2026-12-04"
     }
    ],
    "equity": [
@@ -909,10 +950,15 @@
      "date": "2026-12-04",
      "equity": 87749.0142,
      "index": 42043.09
+    },
+    {
+     "date": "2026-12-07",
+     "equity": 86784.0471,
+     "index": 38886.28
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-04",
+   "last_date": "2026-12-07",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1177,7 +1223,7 @@
    ]
   },
   "composite": {
-   "cash": 78905.75706750002,
+   "cash": 56605.66921750001,
    "positions": [
     {
      "code": "00918",
@@ -1187,49 +1233,48 @@
      "entry": 30.11,
      "entry_cash": 11232.12092,
      "entry_date": "2026-11-25",
-     "held": 8,
+     "held": 9,
      "planned_risk": 449.2848,
      "stop_pct": 3.0,
      "target1": 31.215853576245152,
-     "stop": 29.400592462827817
-    }
-   ],
-   "pending": [
+     "stop": 29.400592462827817,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-07"
+    },
     {
      "code": "2890",
      "name": "永豐金",
      "group": "其他",
-     "signal_date": "2026-12-04",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 40.0,
-      "ma20": 39.3575,
-      "max_fill_price": 40.8,
-      "max_open_price": 40.75924075924076,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-04T18:54:59.525789+08:00"
+     "shares": 281,
+     "entry": 39.85,
+     "entry_cash": 11229.047849999999,
+     "entry_date": "2026-12-07",
+     "held": 1,
+     "planned_risk": 449.1619,
+     "stop_pct": 3.0,
+     "target1": 41.396491261336685,
+     "stop": 38.989207887056224,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-07"
     },
     {
      "code": "3167",
      "name": "大量",
      "group": "其他",
-     "signal_date": "2026-12-04",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 711.0,
-      "ma20": 684.4,
-      "max_fill_price": 725.22,
-      "max_open_price": 724.4955044955046,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-04T18:54:59.525789+08:00"
+     "shares": 16,
+     "entry": 690.0,
+     "entry_cash": 11071.039999999999,
+     "entry_date": "2026-12-07",
+     "held": 1,
+     "planned_risk": 442.8416,
+     "stop_pct": 3.0,
+     "target1": 716.8133027711763,
+     "stop": 675.1302957922817,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-07"
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "0053",
@@ -1857,10 +1902,15 @@
      "date": "2026-12-04",
      "equity": 90138.5377,
      "index": 42043.09
+    },
+    {
+     "date": "2026-12-07",
+     "equity": 88520.0421,
+     "index": 38886.28
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-04",
+   "last_date": "2026-12-07",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2015,24 +2065,8 @@
    ]
   },
   "ev_only": {
-   "cash": 67103.36561964998,
+   "cash": 66976.84019494998,
    "positions": [
-    {
-     "code": "1216",
-     "name": "統一",
-     "group": "食品",
-     "shares": 143,
-     "entry": 76.3,
-     "entry_cash": 10941.810899999999,
-     "entry_date": "2026-11-24",
-     "held": 9,
-     "planned_risk": 437.6724,
-     "stop_pct": 3.0,
-     "target1": 79.26834064146,
-     "stop": 74.65894728783393,
-     "exit_pending": "持有到期",
-     "trigger_date": "2026-12-04"
-    },
     {
      "code": "00918",
      "name": "大華優利高填息30",
@@ -2041,30 +2075,48 @@
      "entry": 30.11,
      "entry_cash": 11051.28026,
      "entry_date": "2026-11-25",
-     "held": 8,
+     "held": 9,
      "planned_risk": 442.0512,
      "stop_pct": 3.0,
      "target1": 31.217646336775847,
-     "stop": 29.402332235362532
-    }
-   ],
-   "pending": [
+     "stop": 29.402332235362532,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-07"
+    },
     {
      "code": "1303",
      "name": "南亞",
      "group": "塑化",
-     "signal_date": "2026-12-04",
+     "shares": 43,
+     "entry": 252.5,
+     "entry_cash": 10888.357499999998,
+     "entry_date": "2026-12-07",
+     "held": 1,
+     "planned_risk": 435.5343,
+     "stop_pct": 3.0,
+     "target1": 262.32778520397187,
+     "stop": 247.0737578800138,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-07"
+    }
+   ],
+   "pending": [
+    {
+     "code": "2344",
+     "name": "華邦電",
+     "group": "半導體",
+     "signal_date": "2026-12-07",
      "entry_plan": {
       "available": true,
-      "reference_price": 263.0,
-      "ma20": 259.5,
-      "max_fill_price": 268.26,
-      "max_open_price": 267.992007992008,
+      "reference_price": 116.0,
+      "ma20": 112.46000000000001,
+      "max_fill_price": 118.32000000000001,
+      "max_open_price": 118.20179820179823,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      },
      "entry_approved": true,
-     "published_at": "2026-12-04T18:54:59.525789+08:00"
+     "published_at": "2026-12-08T09:14:36.100303+08:00"
     }
    ],
    "trades": [
@@ -2467,6 +2519,26 @@
      "delayed_days": 0,
      "planned_risk": 437.256,
      "trigger_date": "2026-12-03"
+    },
+    {
+     "code": "1216",
+     "name": "統一",
+     "entry_date": "2026-11-24",
+     "exit_date": "2026-12-07",
+     "entry": 76.3,
+     "exit": 75.7,
+     "shares": 143,
+     "entry_cash": 10941.810899999999,
+     "exit_cash": 10761.8320753,
+     "net_pct": -1.644872,
+     "pnl": -179.978825,
+     "success": false,
+     "reason": "持有到期",
+     "late_exit": false,
+     "held": 10,
+     "delayed_days": 0,
+     "planned_risk": 437.6724,
+     "trigger_date": "2026-12-04"
     }
    ],
    "equity": [
@@ -2674,10 +2746,15 @@
      "date": "2026-12-04",
      "equity": 88916.4819,
      "index": 42043.09
+    },
+    {
+     "date": "2026-12-07",
+     "equity": 87785.8172,
+     "index": 38886.28
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-04",
+   "last_date": "2026-12-07",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2802,7 +2879,7 @@
    ]
   },
   "overseas": {
-   "cash": 65800.4486869501,
+   "cash": 65585.7182709501,
    "positions": [
     {
      "code": "2912",
@@ -2812,46 +2889,46 @@
      "entry": 202.5,
      "entry_cash": 10763.2325,
      "entry_date": "2026-11-25",
-     "held": 8,
+     "held": 9,
      "planned_risk": 430.5293,
      "stop_pct": 3.0,
      "target1": 210.39054373917455,
-     "stop": 198.15685417254275
+     "stop": 198.15685417254275,
+     "exit_pending": "持有到期",
+     "trigger_date": "2026-12-07"
     },
-    {
-     "code": "9910",
-     "name": "豐泰",
-     "group": "紡織",
-     "shares": 188,
-     "entry": 58.0,
-     "entry_cash": 10934.903999999999,
-     "entry_date": "2026-12-04",
-     "held": 1,
-     "planned_risk": 437.3962,
-     "stop_pct": 3.0,
-     "target1": 60.25654284857426,
-     "stop": 56.75267490969916,
-     "exit_pending": "風險停損",
-     "trigger_date": "2026-12-04"
-    }
-   ],
-   "pending": [
     {
      "code": "6672",
      "name": "騰輝電子-KY",
      "group": "其他",
-     "signal_date": "2026-12-04",
+     "shares": 25,
+     "entry": 426.0,
+     "entry_cash": 10680.649999999998,
+     "entry_date": "2026-12-07",
+     "held": 1,
+     "planned_risk": 427.226,
+     "stop_pct": 3.0,
+     "target1": 442.61189976335396,
+     "stop": 416.87547125862056
+    }
+   ],
+   "pending": [
+    {
+     "code": "3029",
+     "name": "零壹",
+     "group": "其他",
+     "signal_date": "2026-12-07",
      "entry_plan": {
       "available": true,
-      "reference_price": 463.5,
-      "ma20": 430.725,
-      "max_fill_price": 465.18300000000005,
-      "max_open_price": 464.71828171828184,
+      "reference_price": 152.0,
+      "ma20": 125.425,
+      "max_fill_price": 135.459,
+      "max_open_price": 135.32367632367635,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      },
      "entry_approved": true,
-     "published_at": "2026-12-04T18:54:59.525789+08:00"
+     "published_at": "2026-12-08T09:14:36.100303+08:00"
     }
    ],
    "trades": [
@@ -3414,6 +3491,26 @@
      "delayed_days": 0,
      "planned_risk": 438.4212,
      "trigger_date": "2026-12-03"
+    },
+    {
+     "code": "9910",
+     "name": "豐泰",
+     "entry_date": "2026-12-04",
+     "exit_date": "2026-12-07",
+     "entry": 58.0,
+     "exit": 56.0,
+     "shares": 188,
+     "entry_cash": 10934.903999999999,
+     "exit_cash": 10465.919584,
+     "net_pct": -4.288875,
+     "pnl": -468.984416,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 2,
+     "delayed_days": 0,
+     "planned_risk": 437.3962,
+     "trigger_date": "2026-12-04"
     }
    ],
    "equity": [
@@ -3621,10 +3718,15 @@
      "date": "2026-12-04",
      "equity": 86744.4391,
      "index": 42043.09
+    },
+    {
+     "date": "2026-12-07",
+     "equity": 86631.1018,
+     "index": 38886.28
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-04",
+   "last_date": "2026-12-07",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
