@@ -58,7 +58,7 @@
      "entry": 621.0,
      "entry_cash": 10587.556999999999,
      "entry_date": "2026-12-09",
-     "held": 1,
+     "held": 2,
      "planned_risk": 423.5023,
      "stop_pct": 3.0,
      "target1": 645.2368770918538,
@@ -72,7 +72,7 @@
      "entry": 1440.0,
      "entry_cash": 10110.079999999998,
      "entry_date": "2026-12-09",
-     "held": 1,
+     "held": 2,
      "planned_risk": 404.4032,
      "stop_pct": 3.0,
      "target1": 1496.4645688818202,
@@ -86,7 +86,7 @@
      "entry": 70.9,
      "entry_cash": 10736.6059,
      "entry_date": "2026-12-09",
-     "held": 1,
+     "held": 2,
      "planned_risk": 429.4642,
      "stop_pct": 3.0,
      "target1": 73.66333351624988,
@@ -976,10 +976,15 @@
      "date": "2026-12-09",
      "equity": 86023.1699,
      "index": 38633.29
+    },
+    {
+     "date": "2026-12-10",
+     "equity": 86060.6197,
+     "index": 38633.29
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1254,7 +1259,7 @@
      "entry": 240.0,
      "entry_cash": 10830.8,
      "entry_date": "2026-12-09",
-     "held": 1,
+     "held": 2,
      "planned_risk": 433.232,
      "stop_pct": 3.0,
      "target1": 249.34605841771784,
@@ -1268,11 +1273,13 @@
      "entry": 128.5,
      "entry_cash": 10953.422499999997,
      "entry_date": "2026-12-09",
-     "held": 1,
+     "held": 2,
      "planned_risk": 438.1369,
      "stop_pct": 3.0,
      "target1": 133.49859594682297,
-     "stop": 125.735740165205
+     "stop": 125.735740165205,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-10"
     },
     {
      "code": "1301",
@@ -1282,7 +1289,7 @@
      "entry": 60.5,
      "entry_cash": 10981.450499999999,
      "entry_date": "2026-12-09",
-     "held": 1,
+     "held": 2,
      "planned_risk": 439.258,
      "stop_pct": 3.0,
      "target1": 62.852847222613974,
@@ -1992,10 +1999,15 @@
      "date": "2026-12-09",
      "equity": 87382.3968,
      "index": 38633.29
+    },
+    {
+     "date": "2026-12-10",
+     "equity": 87444.5474,
+     "index": 38633.29
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2160,7 +2172,7 @@
      "entry": 108.0,
      "entry_cash": 10830.8,
      "entry_date": "2026-12-09",
-     "held": 1,
+     "held": 2,
      "planned_risk": 433.232,
      "stop_pct": 3.0,
      "target1": 112.20572628797302,
@@ -2174,7 +2186,7 @@
      "entry": 240.0,
      "entry_cash": 10830.8,
      "entry_date": "2026-12-09",
-     "held": 1,
+     "held": 2,
      "planned_risk": 433.232,
      "stop_pct": 3.0,
      "target1": 249.34605841771784,
@@ -2188,11 +2200,13 @@
      "entry": 128.5,
      "entry_cash": 10824.793999999998,
      "entry_date": "2026-12-09",
-     "held": 1,
+     "held": 2,
      "planned_risk": 432.9918,
      "stop_pct": 3.0,
      "target1": 133.50430504058053,
-     "stop": 125.74128051727514
+     "stop": 125.74128051727514,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-10"
     }
    ],
    "pending": [],
@@ -2878,10 +2892,15 @@
      "date": "2026-12-09",
      "equity": 87086.9424,
      "index": 38633.29
+    },
+    {
+     "date": "2026-12-10",
+     "equity": 87079.4724,
+     "index": 38633.29
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -3016,7 +3035,7 @@
      "entry": 204.0,
      "entry_cash": 10638.607999999998,
      "entry_date": "2026-12-09",
-     "held": 1,
+     "held": 2,
      "planned_risk": 425.5443,
      "stop_pct": 3.0,
      "target1": 211.95808569930935,
@@ -3901,10 +3920,15 @@
      "date": "2026-12-09",
      "equity": 85980.3319,
      "index": 38633.29
+    },
+    {
+     "date": "2026-12-10",
+     "equity": 86083.9162,
+     "index": 38633.29
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
