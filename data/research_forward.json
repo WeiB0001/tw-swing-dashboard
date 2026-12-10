@@ -48,61 +48,52 @@
  },
  "books": {
   "individual": {
-   "cash": 86345.80575079,
-   "positions": [],
-   "pending": [
+   "cash": 54911.56285078999,
+   "positions": [
     {
      "code": "3167",
      "name": "大量",
      "group": "其他",
-     "signal_date": "2026-12-07",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 640.0,
-      "ma20": 679.45,
-      "max_fill_price": 652.8,
-      "max_open_price": 652.1478521478522,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-08T09:14:36.100303+08:00"
+     "shares": 17,
+     "entry": 621.0,
+     "entry_cash": 10587.556999999999,
+     "entry_date": "2026-12-09",
+     "held": 1,
+     "planned_risk": 423.5023,
+     "stop_pct": 3.0,
+     "target1": 645.2368770918538,
+     "stop": 607.7190701823423
     },
     {
      "code": "3665",
      "name": "貿聯-KY",
      "group": "其他",
-     "signal_date": "2026-12-07",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 1500.0,
-      "ma20": 1585.75,
-      "max_fill_price": 1530.0,
-      "max_open_price": 1528.4715284715287,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-08T09:14:36.100303+08:00"
+     "shares": 7,
+     "entry": 1440.0,
+     "entry_cash": 10110.079999999998,
+     "entry_date": "2026-12-09",
+     "held": 1,
+     "planned_risk": 404.4032,
+     "stop_pct": 3.0,
+     "target1": 1496.4645688818202,
+     "stop": 1409.4589789675042
     },
     {
      "code": "2347",
      "name": "聯強",
      "group": "電子通路",
-     "signal_date": "2026-12-08",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 70.9,
-      "ma20": 73.195,
-      "max_fill_price": 72.31800000000001,
-      "max_open_price": 72.24575424575427,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-08T15:24:33.243402+08:00"
+     "shares": 151,
+     "entry": 70.9,
+     "entry_cash": 10736.6059,
+     "entry_date": "2026-12-09",
+     "held": 1,
+     "planned_risk": 429.4642,
+     "stop_pct": 3.0,
+     "target1": 73.66333351624988,
+     "stop": 69.3800120605238
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "0052",
@@ -980,10 +971,15 @@
      "date": "2026-12-08",
      "equity": 86345.8058,
      "index": 38886.28
+    },
+    {
+     "date": "2026-12-09",
+     "equity": 86023.1699,
+     "index": 38633.29
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-08",
+   "last_date": "2026-12-09",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1248,61 +1244,52 @@
    ]
   },
   "composite": {
-   "cash": 88031.39605342002,
-   "positions": [],
-   "pending": [
+   "cash": 55265.72305342001,
+   "positions": [
     {
      "code": "3413",
      "name": "京鼎",
      "group": "半導體",
-     "signal_date": "2026-12-08",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 242.0,
-      "ma20": 238.275,
-      "max_fill_price": 246.84,
-      "max_open_price": 246.59340659340663,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-08T15:24:33.243402+08:00"
+     "shares": 45,
+     "entry": 240.0,
+     "entry_cash": 10830.8,
+     "entry_date": "2026-12-09",
+     "held": 1,
+     "planned_risk": 433.232,
+     "stop_pct": 3.0,
+     "target1": 249.34605841771784,
+     "stop": 234.84703917112247
     },
     {
      "code": "2377",
      "name": "微星",
      "group": "電腦週邊",
-     "signal_date": "2026-12-08",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 130.5,
-      "ma20": 129.775,
-      "max_fill_price": 133.11,
-      "max_open_price": 132.977022977023,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-08T15:24:33.243402+08:00"
+     "shares": 85,
+     "entry": 128.5,
+     "entry_cash": 10953.422499999997,
+     "entry_date": "2026-12-09",
+     "held": 1,
+     "planned_risk": 438.1369,
+     "stop_pct": 3.0,
+     "target1": 133.49859594682297,
+     "stop": 125.735740165205
     },
     {
      "code": "1301",
      "name": "台塑",
      "group": "塑化",
-     "signal_date": "2026-12-08",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 60.5,
-      "ma20": 62.585,
-      "max_fill_price": 61.71,
-      "max_open_price": 61.64835164835166,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-08T15:24:33.243402+08:00"
+     "shares": 181,
+     "entry": 60.5,
+     "entry_cash": 10981.450499999999,
+     "entry_date": "2026-12-09",
+     "held": 1,
+     "planned_risk": 439.258,
+     "stop_pct": 3.0,
+     "target1": 62.852847222613974,
+     "stop": 59.197978879592775
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "0053",
@@ -2000,10 +1987,15 @@
      "date": "2026-12-08",
      "equity": 88031.3961,
      "index": 38886.28
+    },
+    {
+     "date": "2026-12-09",
+     "equity": 87382.3968,
+     "index": 38633.29
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-08",
+   "last_date": "2026-12-09",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2158,61 +2150,52 @@
    ]
   },
   "ev_only": {
-   "cash": 87417.12135300999,
-   "positions": [],
-   "pending": [
+   "cash": 54930.72735300999,
+   "positions": [
     {
      "code": "2344",
      "name": "華邦電",
      "group": "半導體",
-     "signal_date": "2026-12-07",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 116.0,
-      "ma20": 112.46000000000001,
-      "max_fill_price": 118.32000000000001,
-      "max_open_price": 118.20179820179823,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-08T09:14:36.100303+08:00"
+     "shares": 100,
+     "entry": 108.0,
+     "entry_cash": 10830.8,
+     "entry_date": "2026-12-09",
+     "held": 1,
+     "planned_risk": 433.232,
+     "stop_pct": 3.0,
+     "target1": 112.20572628797302,
+     "stop": 105.68116762700512
     },
     {
      "code": "3413",
      "name": "京鼎",
      "group": "半導體",
-     "signal_date": "2026-12-08",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 242.0,
-      "ma20": 238.275,
-      "max_fill_price": 246.84,
-      "max_open_price": 246.59340659340663,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-08T15:24:33.243402+08:00"
+     "shares": 45,
+     "entry": 240.0,
+     "entry_cash": 10830.8,
+     "entry_date": "2026-12-09",
+     "held": 1,
+     "planned_risk": 433.232,
+     "stop_pct": 3.0,
+     "target1": 249.34605841771784,
+     "stop": 234.84703917112247
     },
     {
      "code": "2377",
      "name": "微星",
      "group": "電腦週邊",
-     "signal_date": "2026-12-08",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 130.5,
-      "ma20": 129.775,
-      "max_fill_price": 133.11,
-      "max_open_price": 132.977022977023,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-08T15:24:33.243402+08:00"
+     "shares": 84,
+     "entry": 128.5,
+     "entry_cash": 10824.793999999998,
+     "entry_date": "2026-12-09",
+     "held": 1,
+     "planned_risk": 432.9918,
+     "stop_pct": 3.0,
+     "target1": 133.50430504058053,
+     "stop": 125.74128051727514
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "0053",
@@ -2890,10 +2873,15 @@
      "date": "2026-12-08",
      "equity": 87417.1214,
      "index": 38886.28
+    },
+    {
+     "date": "2026-12-09",
+     "equity": 87086.9424,
+     "index": 38633.29
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-08",
+   "last_date": "2026-12-09",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -3018,59 +3006,57 @@
    ]
   },
   "overseas": {
-   "cash": 76281.7145479501,
+   "cash": 75408.83602295011,
    "positions": [
-    {
-     "code": "6672",
-     "name": "騰輝電子-KY",
-     "group": "其他",
-     "shares": 25,
-     "entry": 426.0,
-     "entry_cash": 10680.649999999998,
-     "entry_date": "2026-12-07",
-     "held": 2,
-     "planned_risk": 427.226,
-     "stop_pct": 3.0,
-     "target1": 442.61189976335396,
-     "stop": 416.87547125862056,
-     "exit_pending": "風險停損",
-     "trigger_date": "2026-12-08"
-    }
-   ],
-   "pending": [
-    {
-     "code": "3029",
-     "name": "零壹",
-     "group": "其他",
-     "signal_date": "2026-12-07",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 152.0,
-      "ma20": 125.425,
-      "max_fill_price": 135.459,
-      "max_open_price": 135.32367632367635,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-08T09:14:36.100303+08:00"
-    },
     {
      "code": "2912",
      "name": "統一超",
      "group": "貿易百貨",
-     "signal_date": "2026-12-08",
+     "shares": 52,
+     "entry": 204.0,
+     "entry_cash": 10638.607999999998,
+     "entry_date": "2026-12-09",
+     "held": 1,
+     "planned_risk": 425.5443,
+     "stop_pct": 3.0,
+     "target1": 211.95808569930935,
+     "stop": 199.6335074369176
+    }
+   ],
+   "pending": [
+    {
+     "code": "2466",
+     "name": "冠西電",
+     "group": "其他",
+     "signal_date": "2026-12-09",
      "entry_plan": {
       "available": true,
-      "reference_price": 204.5,
-      "ma20": 207.75,
-      "max_fill_price": 208.59,
-      "max_open_price": 208.3816183816184,
+      "reference_price": 409.5,
+      "ma20": 400.4,
+      "max_fill_price": 417.69,
+      "max_open_price": 417.2727272727273,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      },
      "entry_approved": true,
-     "published_at": "2026-12-08T15:24:33.243402+08:00"
+     "published_at": "2026-12-10T10:23:10.988430+08:00"
+    },
+    {
+     "code": "6024",
+     "name": "群益期",
+     "group": "其他",
+     "signal_date": "2026-12-09",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 57.2,
+      "ma20": 55.214999999999996,
+      "max_fill_price": 58.344,
+      "max_open_price": 58.28571428571429,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-10T10:23:10.988430+08:00"
     }
    ],
    "trades": [
@@ -3673,6 +3659,26 @@
      "delayed_days": 0,
      "planned_risk": 430.5293,
      "trigger_date": "2026-12-07"
+    },
+    {
+     "code": "6672",
+     "name": "騰輝電子-KY",
+     "entry_date": "2026-12-07",
+     "exit_date": "2026-12-09",
+     "entry": 426.0,
+     "exit": 393.0,
+     "shares": 25,
+     "entry_cash": 10680.649999999998,
+     "exit_cash": 9765.729475000002,
+     "net_pct": -8.56615,
+     "pnl": -914.920525,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 3,
+     "delayed_days": 0,
+     "planned_risk": 427.226,
+     "trigger_date": "2026-12-08"
     }
    ],
    "equity": [
@@ -3890,10 +3896,15 @@
      "date": "2026-12-08",
      "equity": 86184.3944,
      "index": 38886.28
+    },
+    {
+     "date": "2026-12-09",
+     "equity": 85980.3319,
+     "index": 38633.29
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-08",
+   "last_date": "2026-12-09",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -3991,6 +4002,21 @@
       "ma20": 102.69000000000001,
       "max_fill_price": 98.532,
       "max_open_price": 98.43356643356644,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     }
+    },
+    {
+     "code": "3029",
+     "date": "2026-12-09",
+     "reason": "超過進場上限，不追價",
+     "open": 152.0,
+     "entry_plan": {
+      "available": true,
+      "reference_price": 152.0,
+      "ma20": 125.425,
+      "max_fill_price": 135.459,
+      "max_open_price": 135.32367632367635,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      }
