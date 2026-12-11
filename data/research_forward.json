@@ -58,11 +58,13 @@
      "entry": 621.0,
      "entry_cash": 10587.556999999999,
      "entry_date": "2026-12-09",
-     "held": 2,
+     "held": 3,
      "planned_risk": 423.5023,
      "stop_pct": 3.0,
      "target1": 645.2368770918538,
-     "stop": 607.7190701823423
+     "stop": 607.7190701823423,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-11"
     },
     {
      "code": "3665",
@@ -72,11 +74,13 @@
      "entry": 1440.0,
      "entry_cash": 10110.079999999998,
      "entry_date": "2026-12-09",
-     "held": 2,
+     "held": 3,
      "planned_risk": 404.4032,
      "stop_pct": 3.0,
      "target1": 1496.4645688818202,
-     "stop": 1409.4589789675042
+     "stop": 1409.4589789675042,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-11"
     },
     {
      "code": "2347",
@@ -86,7 +90,7 @@
      "entry": 70.9,
      "entry_cash": 10736.6059,
      "entry_date": "2026-12-09",
-     "held": 2,
+     "held": 3,
      "planned_risk": 429.4642,
      "stop_pct": 3.0,
      "target1": 73.66333351624988,
@@ -981,10 +985,15 @@
      "date": "2026-12-10",
      "equity": 86060.6197,
      "index": 38633.29
+    },
+    {
+     "date": "2026-12-11",
+     "equity": 83916.3248,
+     "index": 38880.12
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-10",
+   "last_date": "2026-12-11",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1249,7 +1258,7 @@
    ]
   },
   "composite": {
-   "cash": 55265.72305342001,
+   "cash": 65489.61390842001,
    "positions": [
     {
      "code": "3413",
@@ -1259,27 +1268,13 @@
      "entry": 240.0,
      "entry_cash": 10830.8,
      "entry_date": "2026-12-09",
-     "held": 2,
+     "held": 3,
      "planned_risk": 433.232,
      "stop_pct": 3.0,
      "target1": 249.34605841771784,
-     "stop": 234.84703917112247
-    },
-    {
-     "code": "2377",
-     "name": "微星",
-     "group": "電腦週邊",
-     "shares": 85,
-     "entry": 128.5,
-     "entry_cash": 10953.422499999997,
-     "entry_date": "2026-12-09",
-     "held": 2,
-     "planned_risk": 438.1369,
-     "stop_pct": 3.0,
-     "target1": 133.49859594682297,
-     "stop": 125.735740165205,
+     "stop": 234.84703917112247,
      "exit_pending": "風險停損",
-     "trigger_date": "2026-12-10"
+     "trigger_date": "2026-12-11"
     },
     {
      "code": "1301",
@@ -1289,14 +1284,34 @@
      "entry": 60.5,
      "entry_cash": 10981.450499999999,
      "entry_date": "2026-12-09",
-     "held": 2,
+     "held": 3,
      "planned_risk": 439.258,
      "stop_pct": 3.0,
      "target1": 62.852847222613974,
-     "stop": 59.197978879592775
+     "stop": 59.197978879592775,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-11"
     }
    ],
-   "pending": [],
+   "pending": [
+    {
+     "code": "2851",
+     "name": "中再保",
+     "group": "其他",
+     "signal_date": "2026-12-11",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 42.9,
+      "ma20": 42.54,
+      "max_fill_price": 43.758,
+      "max_open_price": 43.71428571428572,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-11T19:22:58.048746+08:00"
+    }
+   ],
    "trades": [
     {
      "code": "0053",
@@ -1777,6 +1792,26 @@
      "delayed_days": 0,
      "planned_risk": 442.8416,
      "trigger_date": "2026-12-07"
+    },
+    {
+     "code": "2377",
+     "name": "微星",
+     "entry_date": "2026-12-09",
+     "exit_date": "2026-12-11",
+     "entry": 128.5,
+     "exit": 121.0,
+     "shares": 85,
+     "entry_cash": 10953.422499999997,
+     "exit_cash": 10223.890855,
+     "net_pct": -6.660308,
+     "pnl": -729.531645,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 3,
+     "delayed_days": 0,
+     "planned_risk": 438.1369,
+     "trigger_date": "2026-12-10"
     }
    ],
    "equity": [
@@ -2004,10 +2039,15 @@
      "date": "2026-12-10",
      "equity": 87444.5474,
      "index": 38633.29
+    },
+    {
+     "date": "2026-12-11",
+     "equity": 85876.1414,
+     "index": 38880.12
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-10",
+   "last_date": "2026-12-11",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2162,7 +2202,7 @@
    ]
   },
   "ev_only": {
-   "cash": 54930.72735300999,
+   "cash": 65034.101845009995,
    "positions": [
     {
      "code": "2344",
@@ -2172,11 +2212,13 @@
      "entry": 108.0,
      "entry_cash": 10830.8,
      "entry_date": "2026-12-09",
-     "held": 2,
+     "held": 3,
      "planned_risk": 433.232,
      "stop_pct": 3.0,
      "target1": 112.20572628797302,
-     "stop": 105.68116762700512
+     "stop": 105.68116762700512,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-11"
     },
     {
      "code": "3413",
@@ -2186,30 +2228,34 @@
      "entry": 240.0,
      "entry_cash": 10830.8,
      "entry_date": "2026-12-09",
-     "held": 2,
+     "held": 3,
      "planned_risk": 433.232,
      "stop_pct": 3.0,
      "target1": 249.34605841771784,
-     "stop": 234.84703917112247
-    },
-    {
-     "code": "2377",
-     "name": "微星",
-     "group": "電腦週邊",
-     "shares": 84,
-     "entry": 128.5,
-     "entry_cash": 10824.793999999998,
-     "entry_date": "2026-12-09",
-     "held": 2,
-     "planned_risk": 432.9918,
-     "stop_pct": 3.0,
-     "target1": 133.50430504058053,
-     "stop": 125.74128051727514,
+     "stop": 234.84703917112247,
      "exit_pending": "風險停損",
-     "trigger_date": "2026-12-10"
+     "trigger_date": "2026-12-11"
     }
    ],
-   "pending": [],
+   "pending": [
+    {
+     "code": "2851",
+     "name": "中再保",
+     "group": "其他",
+     "signal_date": "2026-12-11",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 42.9,
+      "ma20": 42.54,
+      "max_fill_price": 43.758,
+      "max_open_price": 43.71428571428572,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-11T19:22:58.048746+08:00"
+    }
+   ],
    "trades": [
     {
      "code": "0053",
@@ -2670,6 +2716,26 @@
      "delayed_days": 0,
      "planned_risk": 435.5343,
      "trigger_date": "2026-12-07"
+    },
+    {
+     "code": "2377",
+     "name": "微星",
+     "entry_date": "2026-12-09",
+     "exit_date": "2026-12-11",
+     "entry": 128.5,
+     "exit": 121.0,
+     "shares": 84,
+     "entry_cash": 10824.793999999998,
+     "exit_cash": 10103.374492,
+     "net_pct": -6.66451,
+     "pnl": -721.419508,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 3,
+     "delayed_days": 0,
+     "planned_risk": 432.9918,
+     "trigger_date": "2026-12-10"
     }
    ],
    "equity": [
@@ -2897,10 +2963,15 @@
      "date": "2026-12-10",
      "equity": 87079.4724,
      "index": 38633.29
+    },
+    {
+     "date": "2026-12-11",
+     "equity": 85384.7733,
+     "index": 38880.12
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-10",
+   "last_date": "2026-12-11",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -3025,7 +3096,7 @@
    ]
   },
   "overseas": {
-   "cash": 75408.83602295011,
+   "cash": 54054.543022950114,
    "positions": [
     {
      "code": "2912",
@@ -3035,49 +3106,42 @@
      "entry": 204.0,
      "entry_cash": 10638.607999999998,
      "entry_date": "2026-12-09",
-     "held": 2,
+     "held": 3,
      "planned_risk": 425.5443,
      "stop_pct": 3.0,
      "target1": 211.95808569930935,
      "stop": 199.6335074369176
-    }
-   ],
-   "pending": [
+    },
     {
      "code": "2466",
      "name": "冠西電",
      "group": "其他",
-     "signal_date": "2026-12-09",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 409.5,
-      "ma20": 400.4,
-      "max_fill_price": 417.69,
-      "max_open_price": 417.2727272727273,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-10T10:23:10.988430+08:00"
+     "shares": 28,
+     "entry": 378.5,
+     "entry_cash": 10628.598,
+     "entry_date": "2026-12-11",
+     "held": 1,
+     "planned_risk": 425.1439,
+     "stop_pct": 3.0,
+     "target1": 393.26674216844725,
+     "stop": 370.39977576085903
     },
     {
      "code": "6024",
      "name": "群益期",
      "group": "其他",
-     "signal_date": "2026-12-09",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 57.2,
-      "ma20": 55.214999999999996,
-      "max_fill_price": 58.344,
-      "max_open_price": 58.28571428571429,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-10T10:23:10.988430+08:00"
+     "shares": 186,
+     "entry": 57.5,
+     "entry_cash": 10725.694999999998,
+     "entry_date": "2026-12-11",
+     "held": 1,
+     "planned_risk": 429.0278,
+     "stop_pct": 3.0,
+     "target1": 59.74129050805315,
+     "stop": 56.26750417116136
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "2317",
@@ -3925,10 +3989,15 @@
      "date": "2026-12-10",
      "equity": 86083.9162,
      "index": 38633.29
+    },
+    {
+     "date": "2026-12-11",
+     "equity": 85440.3497,
+     "index": 38880.12
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-10",
+   "last_date": "2026-12-11",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {

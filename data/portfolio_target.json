@@ -228,10 +228,15 @@
    "date": "2026-12-10",
    "equity": 100000.0,
    "index": 38633.29
+  },
+  {
+   "date": "2026-12-11",
+   "equity": 100000.0,
+   "index": 38880.12
   }
  ],
  "start_index": 49712.04,
- "last_date": "2026-12-10",
+ "last_date": "2026-12-11",
  "forward_start": "2026-10-06",
  "mode": "forward_test",
  "strategy": {
