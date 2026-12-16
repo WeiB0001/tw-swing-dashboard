@@ -58,7 +58,7 @@
      "entry": 70.9,
      "entry_cash": 10736.6059,
      "entry_date": "2026-12-09",
-     "held": 5,
+     "held": 6,
      "planned_risk": 429.4642,
      "stop_pct": 3.0,
      "target1": 73.66333351624988,
@@ -72,7 +72,7 @@
      "entry": 27.23,
      "entry_cash": 10514.033549999998,
      "entry_date": "2026-12-15",
-     "held": 1,
+     "held": 2,
      "planned_risk": 420.5613,
      "stop_pct": 3.0,
      "target1": 28.236846902412466,
@@ -86,7 +86,7 @@
      "entry": 193.0,
      "entry_cash": 10259.229,
      "entry_date": "2026-12-15",
-     "held": 1,
+     "held": 2,
      "planned_risk": 410.3692,
      "stop_pct": 3.0,
      "target1": 200.15493745582324,
@@ -1036,10 +1036,15 @@
      "date": "2026-12-15",
      "equity": 83822.7568,
      "index": 37028.17
+    },
+    {
+     "date": "2026-12-16",
+     "equity": 84623.4008,
+     "index": 36102.06
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-15",
+   "last_date": "2026-12-16",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1314,7 +1319,7 @@
      "entry": 43.4,
      "entry_cash": 10750.5198,
      "entry_date": "2026-12-14",
-     "held": 2,
+     "held": 3,
      "planned_risk": 430.0208,
      "stop_pct": 3.0,
      "target1": 45.091304413375894,
@@ -1328,7 +1333,7 @@
      "entry": 43.55,
      "entry_cash": 10744.013299999999,
      "entry_date": "2026-12-15",
-     "held": 1,
+     "held": 2,
      "planned_risk": 429.7605,
      "stop_pct": 3.0,
      "target1": 45.24725041029646,
@@ -1342,7 +1347,7 @@
      "entry": 21.8,
      "entry_cash": 10756.3256,
      "entry_date": "2026-12-15",
-     "held": 1,
+     "held": 2,
      "planned_risk": 430.253,
      "stop_pct": 3.0,
      "target1": 22.64950439426714,
@@ -2132,10 +2137,15 @@
      "date": "2026-12-15",
      "equity": 85758.9881,
      "index": 37028.17
+    },
+    {
+     "date": "2026-12-16",
+     "equity": 86200.815,
+     "index": 36102.06
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-15",
+   "last_date": "2026-12-16",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2300,7 +2310,7 @@
      "entry": 43.4,
      "entry_cash": 10707.0764,
      "entry_date": "2026-12-14",
-     "held": 2,
+     "held": 3,
      "planned_risk": 428.2831,
      "stop_pct": 3.0,
      "target1": 45.09197527558301,
@@ -2314,7 +2324,7 @@
      "entry": 43.55,
      "entry_cash": 10700.41975,
      "entry_date": "2026-12-15",
-     "held": 1,
+     "held": 2,
      "planned_risk": 428.0168,
      "stop_pct": 3.0,
      "target1": 45.24792674892976,
@@ -2328,7 +2338,7 @@
      "entry": 21.8,
      "entry_cash": 10712.682,
      "entry_date": "2026-12-15",
-     "held": 1,
+     "held": 2,
      "planned_risk": 428.5073,
      "stop_pct": 3.0,
      "target1": 22.64984256358379,
@@ -3098,10 +3108,15 @@
      "date": "2026-12-15",
      "equity": 85356.0202,
      "index": 37028.17
+    },
+    {
+     "date": "2026-12-16",
+     "equity": 85796.0543,
+     "index": 36102.06
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-15",
+   "last_date": "2026-12-16",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -3226,7 +3241,7 @@
    ]
   },
   "overseas": {
-   "cash": 64371.85895935012,
+   "cash": 64746.70267535011,
    "positions": [
     {
      "code": "2912",
@@ -3236,46 +3251,46 @@
      "entry": 204.0,
      "entry_cash": 10638.607999999998,
      "entry_date": "2026-12-09",
-     "held": 5,
+     "held": 6,
      "planned_risk": 425.5443,
      "stop_pct": 3.0,
      "target1": 211.95808569930935,
      "stop": 199.6335074369176
     },
     {
-     "code": "2466",
-     "name": "冠西電",
+     "code": "2468",
+     "name": "華經",
      "group": "其他",
-     "shares": 28,
-     "entry": 378.5,
-     "entry_cash": 10628.598,
-     "entry_date": "2026-12-11",
-     "held": 3,
-     "planned_risk": 425.1439,
+     "shares": 146,
+     "entry": 73.3,
+     "entry_cash": 10732.501799999998,
+     "entry_date": "2026-12-16",
+     "held": 1,
+     "planned_risk": 429.3001,
      "stop_pct": 3.0,
-     "target1": 393.26674216844725,
-     "stop": 370.39977576085903,
-     "exit_pending": "淨利觸發",
-     "trigger_date": "2026-12-15"
+     "target1": 76.15698064341254,
+     "stop": 71.72866348163471,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-16"
     }
    ],
    "pending": [
     {
-     "code": "2468",
-     "name": "華經",
-     "group": "其他",
-     "signal_date": "2026-12-15",
+     "code": "2881",
+     "name": "富邦金",
+     "group": "金融",
+     "signal_date": "2026-12-16",
      "entry_plan": {
       "available": true,
-      "reference_price": 73.0,
-      "ma20": 68.725,
-      "max_fill_price": 74.223,
-      "max_open_price": 74.14885114885115,
+      "reference_price": 122.5,
+      "ma20": 131.575,
+      "max_fill_price": 124.95,
+      "max_open_price": 124.82517482517484,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      },
      "entry_approved": true,
-     "published_at": "2026-12-15T17:27:54.659841+08:00"
+     "published_at": "2026-12-16T17:42:04.135416+08:00"
     }
    ],
    "trades": [
@@ -3918,6 +3933,26 @@
      "delayed_days": 0,
      "planned_risk": 429.0278,
      "trigger_date": "2026-12-14"
+    },
+    {
+     "code": "2466",
+     "name": "冠西電",
+     "entry_date": "2026-12-11",
+     "exit_date": "2026-12-16",
+     "entry": 378.5,
+     "exit": 399.0,
+     "shares": 28,
+     "entry_cash": 10628.598,
+     "exit_cash": 11107.345516,
+     "net_pct": 4.504334,
+     "pnl": 478.747516,
+     "success": true,
+     "reason": "淨利觸發",
+     "late_exit": false,
+     "held": 4,
+     "delayed_days": 0,
+     "planned_risk": 425.1439,
+     "trigger_date": "2026-12-15"
     }
    ],
    "equity": [
@@ -4160,10 +4195,15 @@
      "date": "2026-12-15",
      "equity": 86190.1408,
      "index": 37028.17
+    },
+    {
+     "date": "2026-12-16",
+     "equity": 85475.5564,
+     "index": 36102.06
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-15",
+   "last_date": "2026-12-16",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
