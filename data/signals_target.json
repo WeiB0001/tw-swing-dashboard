@@ -6667,9 +6667,18 @@
      "regime": "bear"
     },
     {
-     "symbol": "3653",
+     "symbol": "3035",
      "date": "2026-12-16",
      "rank": 8,
+     "ref_price": 185.0,
+     "score": 59.6,
+     "pattern": "區間整理",
+     "regime": "bear"
+    },
+    {
+     "symbol": "3653",
+     "date": "2026-12-16",
+     "rank": 9,
      "ref_price": 5005.0,
      "score": 64.0,
      "pattern": "區間整理",
@@ -6678,16 +6687,25 @@
     {
      "symbol": "6278",
      "date": "2026-12-16",
-     "rank": 9,
+     "rank": 10,
      "ref_price": 161.5,
      "score": 62.9,
      "pattern": "區間整理",
      "regime": "bear"
     },
     {
+     "symbol": "8033",
+     "date": "2026-12-16",
+     "rank": 11,
+     "ref_price": 124.5,
+     "score": 55.5,
+     "pattern": "區間整理",
+     "regime": "bear"
+    },
+    {
      "symbol": "6515",
      "date": "2026-12-16",
-     "rank": 10,
+     "rank": 12,
      "ref_price": 3040.0,
      "score": 55.6,
      "pattern": "區間整理",
@@ -6696,7 +6714,7 @@
     {
      "symbol": "3037",
      "date": "2026-12-16",
-     "rank": 11,
+     "rank": 13,
      "ref_price": 597.0,
      "score": 56.7,
      "pattern": "區間整理",
@@ -6705,7 +6723,7 @@
     {
      "symbol": "6116",
      "date": "2026-12-16",
-     "rank": 12,
+     "rank": 14,
      "ref_price": 11.05,
      "score": 58.9,
      "pattern": "區間整理",
@@ -6714,7 +6732,7 @@
     {
      "symbol": "2313",
      "date": "2026-12-16",
-     "rank": 13,
+     "rank": 15,
      "ref_price": 174.0,
      "score": 62.9,
      "pattern": "區間整理",
@@ -6723,7 +6741,7 @@
     {
      "symbol": "2464",
      "date": "2026-12-16",
-     "rank": 14,
+     "rank": 16,
      "ref_price": 164.5,
      "score": 58.6,
      "pattern": "區間整理",
@@ -6732,7 +6750,7 @@
     {
      "symbol": "4904",
      "date": "2026-12-16",
-     "rank": 15,
+     "rank": 17,
      "ref_price": 104.0,
      "score": 56.4,
      "pattern": "區間整理",
@@ -6741,28 +6759,10 @@
     {
      "symbol": "8996",
      "date": "2026-12-16",
-     "rank": 16,
+     "rank": 18,
      "ref_price": 1135.0,
      "score": 58.9,
      "pattern": "區間整理",
-     "regime": "bear"
-    },
-    {
-     "symbol": "3702",
-     "date": "2026-12-16",
-     "rank": 17,
-     "ref_price": 83.2,
-     "score": 53.9,
-     "pattern": "強勢但已漲多",
-     "regime": "bear"
-    },
-    {
-     "symbol": "2395",
-     "date": "2026-12-16",
-     "rank": 18,
-     "ref_price": 687.0,
-     "score": 52.2,
-     "pattern": "強勢但已漲多",
      "regime": "bear"
     }
    ]
