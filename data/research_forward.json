@@ -58,7 +58,7 @@
      "entry": 44.96,
      "entry_cash": 10776.18544,
      "entry_date": "2026-12-21",
-     "held": 1,
+     "held": 2,
      "planned_risk": 431.0474,
      "stop_pct": 3.0,
      "target1": 46.618173004824094,
@@ -72,7 +72,7 @@
      "entry": 32.99,
      "entry_cash": 10785.49474,
      "entry_date": "2026-12-21",
-     "held": 1,
+     "held": 2,
      "planned_risk": 431.4198,
      "stop_pct": 3.0,
      "target1": 34.206598567837716,
@@ -1120,10 +1120,15 @@
      "date": "2026-12-21",
      "equity": 86570.1876,
      "index": 39520.69
+    },
+    {
+     "date": "2026-12-22",
+     "equity": 85968.8122,
+     "index": 39520.69
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-21",
+   "last_date": "2026-12-22",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1413,7 +1418,7 @@
      "entry": 26.3,
      "entry_cash": 10734.8041,
      "entry_date": "2026-12-21",
-     "held": 1,
+     "held": 2,
      "planned_risk": 429.3922,
      "stop_pct": 3.0,
      "target1": 27.325061570852995,
@@ -2318,10 +2323,15 @@
      "date": "2026-12-21",
      "equity": 85839.8998,
      "index": 39520.69
+    },
+    {
+     "date": "2026-12-22",
+     "equity": 85839.8998,
+     "index": 39520.69
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-21",
+   "last_date": "2026-12-22",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2486,7 +2496,7 @@
      "entry": 26.3,
      "entry_cash": 10682.151499999998,
      "entry_date": "2026-12-21",
-     "held": 1,
+     "held": 2,
      "planned_risk": 427.2861,
      "stop_pct": 3.0,
      "target1": 27.32555616155799,
@@ -3371,10 +3381,15 @@
      "date": "2026-12-21",
      "equity": 85436.4477,
      "index": 39520.69
+    },
+    {
+     "date": "2026-12-22",
+     "equity": 85436.4477,
+     "index": 39520.69
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-21",
+   "last_date": "2026-12-22",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -3499,24 +3514,8 @@
    ]
   },
   "overseas": {
-   "cash": 65973.92175195011,
+   "cash": 76415.93726395011,
    "positions": [
-    {
-     "code": "2912",
-     "name": "統一超",
-     "group": "貿易百貨",
-     "shares": 52,
-     "entry": 204.0,
-     "entry_cash": 10638.607999999998,
-     "entry_date": "2026-12-09",
-     "held": 9,
-     "planned_risk": 425.5443,
-     "stop_pct": 3.0,
-     "target1": 211.95808569930935,
-     "stop": 199.6335074369176,
-     "exit_pending": "持有到期",
-     "trigger_date": "2026-12-21"
-    },
     {
      "code": "6669",
      "name": "緯穎",
@@ -3525,7 +3524,7 @@
      "entry": 1620.0,
      "entry_cash": 9749.72,
      "entry_date": "2026-12-21",
-     "held": 1,
+     "held": 2,
      "planned_risk": 389.9888,
      "stop_pct": 3.0,
      "target1": 1683.765276476744,
@@ -3549,6 +3548,23 @@
      },
      "entry_approved": true,
      "published_at": "2026-12-22T11:00:12.931350+08:00"
+    },
+    {
+     "code": "3706",
+     "name": "神達",
+     "group": "其他",
+     "signal_date": "2026-12-22",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 72.3,
+      "ma20": 61.42999999999999,
+      "max_fill_price": 66.3444,
+      "max_open_price": 66.27812187812188,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-23T02:44:46.373803+08:00"
     }
    ],
    "trades": [
@@ -4251,6 +4267,26 @@
      "delayed_days": 0,
      "planned_risk": 427.5263,
      "trigger_date": "2026-12-17"
+    },
+    {
+     "code": "2912",
+     "name": "統一超",
+     "entry_date": "2026-12-09",
+     "exit_date": "2026-12-22",
+     "entry": 204.0,
+     "exit": 202.0,
+     "shares": 52,
+     "entry_cash": 10638.607999999998,
+     "exit_cash": 10442.015512,
+     "net_pct": -1.847916,
+     "pnl": -196.592488,
+     "success": false,
+     "reason": "持有到期",
+     "late_exit": false,
+     "held": 10,
+     "delayed_days": 0,
+     "planned_risk": 425.5443,
+     "trigger_date": "2026-12-21"
     }
    ],
    "equity": [
@@ -4513,10 +4549,15 @@
      "date": "2026-12-21",
      "equity": 86405.7674,
      "index": 39520.69
+    },
+    {
+     "date": "2026-12-22",
+     "equity": 86106.9665,
+     "index": 39520.69
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-21",
+   "last_date": "2026-12-22",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
