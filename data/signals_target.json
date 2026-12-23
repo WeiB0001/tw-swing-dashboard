@@ -48,174 +48,6 @@
  },
  "days": [
   {
-   "date": "2026-10-28",
-   "regime": "bear",
-   "entries": [
-    {
-     "symbol": "2449",
-     "date": "2026-10-28",
-     "rank": 1,
-     "ref_price": 277.5,
-     "score": 51.8,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "7769",
-     "date": "2026-10-28",
-     "rank": 2,
-     "ref_price": 5565.0,
-     "score": 51.3,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "00929",
-     "date": "2026-10-28",
-     "rank": 3,
-     "ref_price": 29.15,
-     "score": 47.7,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "00892",
-     "date": "2026-10-28",
-     "rank": 4,
-     "ref_price": 41.39,
-     "score": 51.0,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "6239",
-     "date": "2026-10-28",
-     "rank": 5,
-     "ref_price": 272.5,
-     "score": 49.6,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "3583",
-     "date": "2026-10-28",
-     "rank": 6,
-     "ref_price": 615.0,
-     "score": 53.5,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "6515",
-     "date": "2026-10-28",
-     "rank": 7,
-     "ref_price": 4935.0,
-     "score": 53.6,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "2327",
-     "date": "2026-10-28",
-     "rank": 8,
-     "ref_price": 547.0,
-     "score": 54.8,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "2464",
-     "date": "2026-10-28",
-     "rank": 9,
-     "ref_price": 179.5,
-     "score": 61.4,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "3711",
-     "date": "2026-10-28",
-     "rank": 10,
-     "ref_price": 695.0,
-     "score": 59.9,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "2455",
-     "date": "2026-10-28",
-     "rank": 11,
-     "ref_price": 512.0,
-     "score": 64.3,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "3413",
-     "date": "2026-10-28",
-     "rank": 12,
-     "ref_price": 279.5,
-     "score": 57.2,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "2383",
-     "date": "2026-10-28",
-     "rank": 13,
-     "ref_price": 5025.0,
-     "score": 61.3,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "2360",
-     "date": "2026-10-28",
-     "rank": 14,
-     "ref_price": 2035.0,
-     "score": 64.1,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "2855",
-     "date": "2026-10-28",
-     "rank": 15,
-     "ref_price": 55.9,
-     "score": 57.4,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "00891",
-     "date": "2026-10-28",
-     "rank": 16,
-     "ref_price": 35.72,
-     "score": 57.0,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "009816",
-     "date": "2026-10-28",
-     "rank": 17,
-     "ref_price": 16.17,
-     "score": 58.4,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    },
-    {
-     "symbol": "2395",
-     "date": "2026-10-28",
-     "rank": 18,
-     "ref_price": 689.0,
-     "score": 58.5,
-     "pattern": "低檔止跌轉強",
-     "regime": "bear"
-    }
-   ]
-  },
-  {
    "date": "2026-10-29",
    "regime": "bear",
    "entries": [
@@ -6762,6 +6594,174 @@
      "rank": 18,
      "ref_price": 1035.0,
      "score": 39.3,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "regime": "sideways",
+   "entries": [
+    {
+     "symbol": "1326",
+     "date": "2026-12-23",
+     "rank": 1,
+     "ref_price": 59.4,
+     "score": 60.7,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "6412",
+     "date": "2026-12-23",
+     "rank": 2,
+     "ref_price": 54.2,
+     "score": 62.1,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "2367",
+     "date": "2026-12-23",
+     "rank": 3,
+     "ref_price": 35.65,
+     "score": 56.9,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "2344",
+     "date": "2026-12-23",
+     "rank": 4,
+     "ref_price": 100.0,
+     "score": 55.3,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "2345",
+     "date": "2026-12-23",
+     "rank": 5,
+     "ref_price": 1495.0,
+     "score": 57.7,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "3653",
+     "date": "2026-12-23",
+     "rank": 6,
+     "ref_price": 4480.0,
+     "score": 56.0,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "1402",
+     "date": "2026-12-23",
+     "rank": 7,
+     "ref_price": 26.55,
+     "score": 43.3,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "1216",
+     "date": "2026-12-23",
+     "rank": 8,
+     "ref_price": 77.0,
+     "score": 36.7,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "3045",
+     "date": "2026-12-23",
+     "rank": 9,
+     "ref_price": 125.5,
+     "score": 38.3,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "1301",
+     "date": "2026-12-23",
+     "rank": 10,
+     "ref_price": 58.2,
+     "score": 44.5,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "8112",
+     "date": "2026-12-23",
+     "rank": 11,
+     "ref_price": 78.1,
+     "score": 36.1,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "2357",
+     "date": "2026-12-23",
+     "rank": 12,
+     "ref_price": 781.0,
+     "score": 43.7,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "3034",
+     "date": "2026-12-23",
+     "rank": 13,
+     "ref_price": 438.5,
+     "score": 41.5,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "00929",
+     "date": "2026-12-23",
+     "rank": 14,
+     "ref_price": 22.89,
+     "score": 39.4,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "0053",
+     "date": "2026-12-23",
+     "rank": 15,
+     "ref_price": 23.81,
+     "score": 40.4,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "2458",
+     "date": "2026-12-23",
+     "rank": 16,
+     "ref_price": 107.5,
+     "score": 40.1,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "4938",
+     "date": "2026-12-23",
+     "rank": 17,
+     "ref_price": 83.1,
+     "score": 38.0,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "3017",
+     "date": "2026-12-23",
+     "rank": 18,
+     "ref_price": 2115.0,
+     "score": 44.8,
      "pattern": "區間整理",
      "regime": "sideways"
     }
