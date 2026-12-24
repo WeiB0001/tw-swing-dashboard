@@ -6739,9 +6739,18 @@
      "regime": "sideways"
     },
     {
-     "symbol": "2458",
+     "symbol": "00934",
      "date": "2026-12-23",
      "rank": 16,
+     "ref_price": 25.89,
+     "score": 32.1,
+     "pattern": "區間整理",
+     "regime": "sideways"
+    },
+    {
+     "symbol": "2458",
+     "date": "2026-12-23",
+     "rank": 17,
      "ref_price": 107.5,
      "score": 40.1,
      "pattern": "區間整理",
@@ -6750,18 +6759,9 @@
     {
      "symbol": "4938",
      "date": "2026-12-23",
-     "rank": 17,
+     "rank": 18,
      "ref_price": 83.1,
      "score": 38.0,
-     "pattern": "區間整理",
-     "regime": "sideways"
-    },
-    {
-     "symbol": "3017",
-     "date": "2026-12-23",
-     "rank": 18,
-     "ref_price": 2115.0,
-     "score": 44.8,
      "pattern": "區間整理",
      "regime": "sideways"
     }
