@@ -48,58 +48,61 @@
  },
  "books": {
   "individual": {
-   "cash": 54668.077459639986,
-   "positions": [
+   "cash": 84377.10156670999,
+   "positions": [],
+   "pending": [
     {
-     "code": "00935",
-     "name": "野村臺灣新科技50",
-     "group": "ETF",
-     "shares": 239,
-     "entry": 44.96,
-     "entry_cash": 10776.18544,
-     "entry_date": "2026-12-21",
-     "held": 3,
-     "planned_risk": 431.0474,
-     "stop_pct": 3.0,
-     "target1": 46.618173004824094,
-     "stop": 43.90743572049061,
-     "exit_pending": "風險停損",
-     "trigger_date": "2026-12-23"
-    },
-    {
-     "code": "00923",
-     "name": "群益台ESG低碳50",
-     "group": "ETF",
-     "shares": 326,
-     "entry": 32.99,
-     "entry_cash": 10785.49474,
-     "entry_date": "2026-12-21",
-     "held": 3,
-     "planned_risk": 431.4198,
-     "stop_pct": 3.0,
-     "target1": 34.206598567837716,
-     "stop": 32.21756210234811,
-     "exit_pending": "風險停損",
-     "trigger_date": "2026-12-23"
-    },
-    {
-     "code": "3665",
-     "name": "貿聯-KY",
+     "code": "6442",
+     "name": "光聖",
      "group": "其他",
-     "shares": 8,
-     "entry": 1255.0,
-     "entry_cash": 10070.039999999999,
-     "entry_date": "2026-12-23",
-     "held": 1,
-     "planned_risk": 402.8016,
-     "stop_pct": 3.0,
-     "target1": 1304.2306599478113,
-     "stop": 1228.4022738887331,
-     "exit_pending": "風險停損",
-     "trigger_date": "2026-12-23"
+     "signal_date": "2026-12-24",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 893.0,
+      "ma20": 983.25,
+      "max_fill_price": 910.86,
+      "max_open_price": 909.95004995005,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-25T02:17:51.687821+08:00"
+    },
+    {
+     "code": "2409",
+     "name": "友達",
+     "group": "光電",
+     "signal_date": "2026-12-24",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 21.2,
+      "ma20": 23.697499999999998,
+      "max_fill_price": 21.624,
+      "max_open_price": 21.602397602397602,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-25T02:17:51.687821+08:00"
+    },
+    {
+     "code": "6271",
+     "name": "同欣電",
+     "group": "其他",
+     "signal_date": "2026-12-24",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 202.0,
+      "ma20": 205.5,
+      "max_fill_price": 206.04,
+      "max_open_price": 205.83416583416584,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-25T02:17:51.687821+08:00"
     }
    ],
-   "pending": [],
    "trades": [
     {
      "code": "0052",
@@ -860,6 +863,66 @@
      "delayed_days": 0,
      "planned_risk": 410.3692,
      "trigger_date": "2026-12-17"
+    },
+    {
+     "code": "00935",
+     "name": "野村臺灣新科技50",
+     "entry_date": "2026-12-21",
+     "exit_date": "2026-12-24",
+     "entry": 44.96,
+     "exit": 42.85,
+     "shares": 239,
+     "entry_cash": 10776.18544,
+     "exit_cash": 10200.67794115,
+     "net_pct": -5.340549,
+     "pnl": -575.507499,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 4,
+     "delayed_days": 0,
+     "planned_risk": 431.0474,
+     "trigger_date": "2026-12-23"
+    },
+    {
+     "code": "00923",
+     "name": "群益台ESG低碳50",
+     "entry_date": "2026-12-21",
+     "exit_date": "2026-12-24",
+     "entry": 32.99,
+     "exit": 31.92,
+     "shares": 326,
+     "entry_cash": 10785.49474,
+     "exit_cash": 10365.11856592,
+     "net_pct": -3.897607,
+     "pnl": -420.376174,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 4,
+     "delayed_days": 0,
+     "planned_risk": 431.4198,
+     "trigger_date": "2026-12-23"
+    },
+    {
+     "code": "3665",
+     "name": "貿聯-KY",
+     "entry_date": "2026-12-23",
+     "exit_date": "2026-12-24",
+     "entry": 1255.0,
+     "exit": 1150.0,
+     "shares": 8,
+     "entry_cash": 10070.039999999999,
+     "exit_cash": 9143.2276,
+     "net_pct": -9.203662,
+     "pnl": -926.8124,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 2,
+     "delayed_days": 0,
+     "planned_risk": 402.8016,
+     "trigger_date": "2026-12-23"
     }
    ],
    "equity": [
@@ -1132,10 +1195,15 @@
      "date": "2026-12-23",
      "equity": 83959.039,
      "index": 38667.49
+    },
+    {
+     "date": "2026-12-24",
+     "equity": 84377.1016,
+     "index": 37271.13
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1415,7 +1483,7 @@
    ]
   },
   "composite": {
-   "cash": 64438.10755582004,
+   "cash": 74852.45751107004,
    "positions": [
     {
      "code": "1402",
@@ -1425,46 +1493,47 @@
      "entry": 26.3,
      "entry_cash": 10734.8041,
      "entry_date": "2026-12-21",
-     "held": 3,
+     "held": 4,
      "planned_risk": 429.3922,
      "stop_pct": 3.0,
      "target1": 27.325061570852995,
      "stop": 25.736184425956445
-    },
-    {
-     "code": "00922",
-     "name": "國泰台灣領袖50",
-     "group": "ETF",
-     "shares": 325,
-     "entry": 32.89,
-     "entry_cash": 10719.939249999998,
-     "entry_date": "2026-12-23",
-     "held": 1,
-     "planned_risk": 428.7976,
-     "stop_pct": 3.0,
-     "target1": 34.10367301928863,
-     "stop": 32.12064323505765,
-     "exit_pending": "風險停損",
-     "trigger_date": "2026-12-23"
     }
    ],
    "pending": [
     {
-     "code": "1326",
-     "name": "台化",
-     "group": "塑化",
-     "signal_date": "2026-12-23",
+     "code": "1101",
+     "name": "台泥",
+     "group": "水泥",
+     "signal_date": "2026-12-24",
      "entry_plan": {
       "available": true,
-      "reference_price": 59.4,
-      "ma20": 60.894999999999996,
-      "max_fill_price": 60.588,
-      "max_open_price": 60.52747252747253,
+      "reference_price": 24.25,
+      "ma20": 24.1525,
+      "max_fill_price": 24.735,
+      "max_open_price": 24.71028971028971,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      },
      "entry_approved": true,
-     "published_at": "2026-12-24T02:39:22.370679+08:00"
+     "published_at": "2026-12-25T02:17:51.687821+08:00"
+    },
+    {
+     "code": "2301",
+     "name": "光寶科",
+     "group": "電腦週邊",
+     "signal_date": "2026-12-24",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 215.0,
+      "ma20": 207.575,
+      "max_fill_price": 219.3,
+      "max_open_price": 219.0809190809191,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-25T02:17:51.687821+08:00"
     }
    ],
    "trades": [
@@ -2067,6 +2136,26 @@
      "delayed_days": 0,
      "planned_risk": 430.253,
      "trigger_date": "2026-12-18"
+    },
+    {
+     "code": "00922",
+     "name": "國泰台灣領袖50",
+     "entry_date": "2026-12-23",
+     "exit_date": "2026-12-24",
+     "entry": 32.89,
+     "exit": 32.17,
+     "shares": 325,
+     "entry_cash": 10719.939249999998,
+     "exit_cash": 10414.349955250002,
+     "net_pct": -2.850663,
+     "pnl": -305.589295,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 2,
+     "delayed_days": 0,
+     "planned_risk": 428.7976,
+     "trigger_date": "2026-12-23"
     }
    ],
    "equity": [
@@ -2339,10 +2428,15 @@
      "date": "2026-12-23",
      "equity": 85419.9674,
      "index": 38667.49
+    },
+    {
+     "date": "2026-12-24",
+     "equity": 85635.6539,
+     "index": 37271.13
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2508,11 +2602,26 @@
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      }
+    },
+    {
+     "code": "1326",
+     "date": "2026-12-24",
+     "reason": "超過進場上限，不追價",
+     "open": 60.7,
+     "entry_plan": {
+      "available": true,
+      "reference_price": 59.4,
+      "ma20": 60.894999999999996,
+      "max_fill_price": 60.588,
+      "max_open_price": 60.52747252747253,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     }
     }
    ]
   },
   "ev_only": {
-   "cash": 64153.09018541,
+   "cash": 74503.22875632,
    "positions": [
     {
      "code": "1402",
@@ -2522,46 +2631,47 @@
      "entry": 26.3,
      "entry_cash": 10682.151499999998,
      "entry_date": "2026-12-21",
-     "held": 3,
+     "held": 4,
      "planned_risk": 427.2861,
      "stop_pct": 3.0,
      "target1": 27.32555616155799,
      "stop": 25.73666439821695
-    },
-    {
-     "code": "00922",
-     "name": "國泰台灣領袖50",
-     "group": "ETF",
-     "shares": 323,
-     "entry": 32.89,
-     "entry_cash": 10654.093469999998,
-     "entry_date": "2026-12-23",
-     "held": 1,
-     "planned_risk": 426.1637,
-     "stop_pct": 3.0,
-     "target1": 34.10444808615146,
-     "stop": 32.12139539354029,
-     "exit_pending": "風險停損",
-     "trigger_date": "2026-12-23"
     }
    ],
    "pending": [
     {
-     "code": "1326",
-     "name": "台化",
-     "group": "塑化",
-     "signal_date": "2026-12-23",
+     "code": "1101",
+     "name": "台泥",
+     "group": "水泥",
+     "signal_date": "2026-12-24",
      "entry_plan": {
       "available": true,
-      "reference_price": 59.4,
-      "ma20": 60.894999999999996,
-      "max_fill_price": 60.588,
-      "max_open_price": 60.52747252747253,
+      "reference_price": 24.25,
+      "ma20": 24.1525,
+      "max_fill_price": 24.735,
+      "max_open_price": 24.71028971028971,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      },
      "entry_approved": true,
-     "published_at": "2026-12-24T02:39:22.370679+08:00"
+     "published_at": "2026-12-25T02:17:51.687821+08:00"
+    },
+    {
+     "code": "2301",
+     "name": "光寶科",
+     "group": "電腦週邊",
+     "signal_date": "2026-12-24",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 215.0,
+      "ma20": 207.575,
+      "max_fill_price": 219.3,
+      "max_open_price": 219.0809190809191,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-25T02:17:51.687821+08:00"
     }
    ],
    "trades": [
@@ -3144,6 +3254,26 @@
      "delayed_days": 0,
      "planned_risk": 428.5073,
      "trigger_date": "2026-12-18"
+    },
+    {
+     "code": "00922",
+     "name": "國泰台灣領袖50",
+     "entry_date": "2026-12-23",
+     "exit_date": "2026-12-24",
+     "entry": 32.89,
+     "exit": 32.17,
+     "shares": 323,
+     "entry_cash": 10654.093469999998,
+     "exit_cash": 10350.13857091,
+     "net_pct": -2.85294,
+     "pnl": -303.954899,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 2,
+     "delayed_days": 0,
+     "planned_risk": 426.1637,
+     "trigger_date": "2026-12-23"
     }
    ],
    "equity": [
@@ -3416,10 +3546,15 @@
      "date": "2026-12-23",
      "equity": 85018.9287,
      "index": 38667.49
+    },
+    {
+     "date": "2026-12-24",
+     "equity": 85233.3381,
+     "index": 37271.13
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -3555,28 +3690,27 @@
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      }
+    },
+    {
+     "code": "1326",
+     "date": "2026-12-24",
+     "reason": "超過進場上限，不追價",
+     "open": 60.7,
+     "entry_plan": {
+      "available": true,
+      "reference_price": 59.4,
+      "ma20": 60.894999999999996,
+      "max_fill_price": 60.588,
+      "max_open_price": 60.52747252747253,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     }
     }
    ]
   },
   "overseas": {
-   "cash": 65657.80986395011,
+   "cash": 75050.03821395012,
    "positions": [
-    {
-     "code": "6669",
-     "name": "緯穎",
-     "group": "電腦週邊",
-     "shares": 6,
-     "entry": 1620.0,
-     "entry_cash": 9749.72,
-     "entry_date": "2026-12-21",
-     "held": 3,
-     "planned_risk": 389.9888,
-     "stop_pct": 3.0,
-     "target1": 1683.765276476744,
-     "stop": 1585.876816301423,
-     "exit_pending": "風險停損",
-     "trigger_date": "2026-12-23"
-    },
     {
      "code": "2845",
      "name": "遠東銀",
@@ -3585,7 +3719,7 @@
      "entry": 11.4,
      "entry_cash": 10758.1274,
      "entry_date": "2026-12-23",
-     "held": 1,
+     "held": 2,
      "planned_risk": 430.3251,
      "stop_pct": 3.0,
      "target1": 11.84422897300318,
@@ -3594,21 +3728,38 @@
    ],
    "pending": [
     {
-     "code": "3706",
-     "name": "神達",
-     "group": "其他",
-     "signal_date": "2026-12-23",
+     "code": "2891",
+     "name": "中信金",
+     "group": "金融",
+     "signal_date": "2026-12-24",
      "entry_plan": {
       "available": true,
-      "reference_price": 73.0,
-      "ma20": 62.17999999999999,
-      "max_fill_price": 67.1544,
-      "max_open_price": 67.08731268731269,
+      "reference_price": 56.4,
+      "ma20": 59.904999999999994,
+      "max_fill_price": 57.528,
+      "max_open_price": 57.47052947052948,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      },
      "entry_approved": true,
-     "published_at": "2026-12-24T02:39:22.370679+08:00"
+     "published_at": "2026-12-25T02:17:51.687821+08:00"
+    },
+    {
+     "code": "2880",
+     "name": "華南金",
+     "group": "金融",
+     "signal_date": "2026-12-24",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 36.65,
+      "ma20": 40.0675,
+      "max_fill_price": 37.383,
+      "max_open_price": 37.34565434565435,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-25T02:17:51.687821+08:00"
     }
    ],
    "trades": [
@@ -4331,6 +4482,26 @@
      "delayed_days": 0,
      "planned_risk": 425.5443,
      "trigger_date": "2026-12-21"
+    },
+    {
+     "code": "6669",
+     "name": "緯穎",
+     "entry_date": "2026-12-21",
+     "exit_date": "2026-12-24",
+     "entry": 1620.0,
+     "exit": 1575.0,
+     "shares": 6,
+     "entry_cash": 9749.72,
+     "exit_cash": 9392.22835,
+     "net_pct": -3.666686,
+     "pnl": -357.49165,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 4,
+     "delayed_days": 0,
+     "planned_risk": 389.9888,
+     "trigger_date": "2026-12-23"
     }
    ],
    "equity": [
@@ -4603,10 +4774,15 @@
      "date": "2026-12-23",
      "equity": 85488.4183,
      "index": 38667.49
+    },
+    {
+     "date": "2026-12-24",
+     "equity": 85714.5608,
+     "index": 37271.13
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-23",
+   "last_date": "2026-12-24",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -4764,6 +4940,21 @@
       "ma20": 61.42999999999999,
       "max_fill_price": 66.3444,
       "max_open_price": 66.27812187812188,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     }
+    },
+    {
+     "code": "3706",
+     "date": "2026-12-24",
+     "reason": "超過進場上限，不追價",
+     "open": 73.0,
+     "entry_plan": {
+      "available": true,
+      "reference_price": 73.0,
+      "ma20": 62.17999999999999,
+      "max_fill_price": 67.1544,
+      "max_open_price": 67.08731268731269,
       "max_premium_pct": 2.0,
       "max_ma20_bias_pct": 8.0
      }
