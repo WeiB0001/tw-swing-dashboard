@@ -47,12 +47,12 @@
       "bootstrap_block_days": 10,
       "bootstrap_reps": 500
     },
-    "generated_at": "2026-12-25 10:08",
-    "generated_iso": "2026-12-25T10:08:46+08:00",
-    "trade_date": "2026-12-25",
+    "generated_at": "2026-12-26 02:19",
+    "generated_iso": "2026-12-26T02:19:08+08:00",
+    "trade_date": "2026-12-26",
     "run_type": "close",
-    "close_run_at": "2026-12-25 10:08",
-    "ranked_at": "2026-12-25 10:08:46",
+    "close_run_at": "2026-12-26 02:19",
+    "ranked_at": "2026-12-26 02:19:08",
     "applies_to": "2026-12-25",
     "premarket_at": null,
     "data_date": "2026-12-24",
@@ -110,17 +110,17 @@
     ],
     "forecast": {
       "available": true,
-      "point": 0.33,
+      "point": 0.34,
       "low": -1.39,
-      "high": 2.06,
+      "high": 2.07,
       "basis": "以那斯達克期貨 +0.46% 代入",
-      "r2": 0.344,
+      "r2": 0.345,
       "samples": 250
     },
     "model": {
       "samples": 250,
-      "r2": 0.344,
-      "beta_nasdaq": 0.304,
+      "r2": 0.345,
+      "beta_nasdaq": 0.307,
       "beta_sox": 0.256,
       "resid_sd": 1.73
     }
