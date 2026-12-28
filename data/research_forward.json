@@ -48,61 +48,56 @@
  },
  "books": {
   "individual": {
-   "cash": 84377.10156670999,
-   "positions": [],
-   "pending": [
+   "cash": 52869.68556670998,
+   "positions": [
     {
      "code": "6442",
      "name": "光聖",
      "group": "其他",
-     "signal_date": "2026-12-24",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 893.0,
-      "ma20": 983.25,
-      "max_fill_price": 910.86,
-      "max_open_price": 909.95004995005,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-25T02:17:51.687821+08:00"
+     "shares": 12,
+     "entry": 872.0,
+     "entry_cash": 10494.464,
+     "entry_date": "2026-12-28",
+     "held": 1,
+     "planned_risk": 419.7786,
+     "stop_pct": 3.0,
+     "target1": 906.0630272532647,
+     "stop": 853.3801337278434,
+     "exit_pending": "淨利觸發",
+     "trigger_date": "2026-12-28"
     },
     {
      "code": "2409",
      "name": "友達",
      "group": "光電",
-     "signal_date": "2026-12-24",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 21.2,
-      "ma20": 23.697499999999998,
-      "max_fill_price": 21.624,
-      "max_open_price": 21.602397602397602,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-25T02:17:51.687821+08:00"
+     "shares": 500,
+     "entry": 21.0,
+     "entry_cash": 10530.499999999998,
+     "entry_date": "2026-12-28",
+     "held": 1,
+     "planned_risk": 421.22,
+     "stop_pct": 3.0,
+     "target1": 21.820044718740807,
+     "stop": 20.551313600461036
     },
     {
      "code": "6271",
      "name": "同欣電",
      "group": "其他",
-     "signal_date": "2026-12-24",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 202.0,
-      "ma20": 205.5,
-      "max_fill_price": 206.04,
-      "max_open_price": 205.83416583416584,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-25T02:17:51.687821+08:00"
+     "shares": 52,
+     "entry": 201.0,
+     "entry_cash": 10482.451999999997,
+     "entry_date": "2026-12-28",
+     "held": 1,
+     "planned_risk": 419.2981,
+     "stop_pct": 3.0,
+     "target1": 208.85258300504034,
+     "stop": 196.70890781221766,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-28"
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "0052",
@@ -1200,10 +1195,15 @@
      "date": "2026-12-24",
      "equity": 84377.1016,
      "index": 37271.13
+    },
+    {
+     "date": "2026-12-28",
+     "equity": 84313.2605,
+     "index": 37870.34
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-28",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1483,7 +1483,7 @@
    ]
   },
   "composite": {
-   "cash": 74852.45751107004,
+   "cash": 53571.23751107004,
    "positions": [
     {
      "code": "1402",
@@ -1493,49 +1493,42 @@
      "entry": 26.3,
      "entry_cash": 10734.8041,
      "entry_date": "2026-12-21",
-     "held": 4,
+     "held": 5,
      "planned_risk": 429.3922,
      "stop_pct": 3.0,
      "target1": 27.325061570852995,
      "stop": 25.736184425956445
-    }
-   ],
-   "pending": [
+    },
     {
      "code": "1101",
      "name": "台泥",
      "group": "水泥",
-     "signal_date": "2026-12-24",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 24.25,
-      "ma20": 24.1525,
-      "max_fill_price": 24.735,
-      "max_open_price": 24.71028971028971,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-25T02:17:51.687821+08:00"
+     "shares": 440,
+     "entry": 24.25,
+     "entry_cash": 10700.67,
+     "entry_date": "2026-12-28",
+     "held": 1,
+     "planned_risk": 428.0268,
+     "stop_pct": 3.0,
+     "target1": 25.195456466770413,
+     "stop": 23.730418437038296
     },
     {
      "code": "2301",
      "name": "光寶科",
      "group": "電腦週邊",
-     "signal_date": "2026-12-24",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 215.0,
-      "ma20": 207.575,
-      "max_fill_price": 219.3,
-      "max_open_price": 219.0809190809191,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-25T02:17:51.687821+08:00"
+     "shares": 50,
+     "entry": 211.0,
+     "entry_cash": 10580.55,
+     "entry_date": "2026-12-28",
+     "held": 1,
+     "planned_risk": 423.222,
+     "stop_pct": 3.0,
+     "target1": 219.2356147521644,
+     "stop": 206.48800254617703
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "0053",
@@ -2433,10 +2426,15 @@
      "date": "2026-12-24",
      "equity": 85635.6539,
      "index": 37271.13
+    },
+    {
+     "date": "2026-12-28",
+     "equity": 85547.176,
+     "index": 37870.34
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-28",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2621,7 +2619,7 @@
    ]
   },
   "ev_only": {
-   "cash": 74503.22875632,
+   "cash": 53270.55725632,
    "positions": [
     {
      "code": "1402",
@@ -2631,49 +2629,42 @@
      "entry": 26.3,
      "entry_cash": 10682.151499999998,
      "entry_date": "2026-12-21",
-     "held": 4,
+     "held": 5,
      "planned_risk": 427.2861,
      "stop_pct": 3.0,
      "target1": 27.32555616155799,
      "stop": 25.73666439821695
-    }
-   ],
-   "pending": [
+    },
     {
      "code": "1101",
      "name": "台泥",
      "group": "水泥",
-     "signal_date": "2026-12-24",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 24.25,
-      "ma20": 24.1525,
-      "max_fill_price": 24.735,
-      "max_open_price": 24.71028971028971,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-25T02:17:51.687821+08:00"
+     "shares": 438,
+     "entry": 24.25,
+     "entry_cash": 10652.1215,
+     "entry_date": "2026-12-28",
+     "held": 1,
+     "planned_risk": 426.0849,
+     "stop_pct": 3.0,
+     "target1": 25.19587949426552,
+     "stop": 23.73082896125769
     },
     {
      "code": "2301",
      "name": "光寶科",
      "group": "電腦週邊",
-     "signal_date": "2026-12-24",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 215.0,
-      "ma20": 207.575,
-      "max_fill_price": 219.3,
-      "max_open_price": 219.0809190809191,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-25T02:17:51.687821+08:00"
+     "shares": 50,
+     "entry": 211.0,
+     "entry_cash": 10580.55,
+     "entry_date": "2026-12-28",
+     "held": 1,
+     "planned_risk": 423.222,
+     "stop_pct": 3.0,
+     "target1": 219.2356147521644,
+     "stop": 206.48800254617703
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "0053",
@@ -3551,10 +3542,15 @@
      "date": "2026-12-24",
      "equity": 85233.3381,
      "index": 37271.13
+    },
+    {
+     "date": "2026-12-28",
+     "equity": 85145.7002,
+     "index": 37870.34
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-28",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -3709,7 +3705,7 @@
    ]
   },
   "overseas": {
-   "cash": 75050.03821395012,
+   "cash": 53693.24271395012,
    "positions": [
     {
      "code": "2845",
@@ -3719,49 +3715,42 @@
      "entry": 11.4,
      "entry_cash": 10758.1274,
      "entry_date": "2026-12-23",
-     "held": 2,
+     "held": 3,
      "planned_risk": 430.3251,
      "stop_pct": 3.0,
      "target1": 11.84422897300318,
      "stop": 11.155516951947689
-    }
-   ],
-   "pending": [
+    },
     {
      "code": "2891",
      "name": "中信金",
      "group": "金融",
-     "signal_date": "2026-12-24",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 56.4,
-      "ma20": 59.904999999999994,
-      "max_fill_price": 57.528,
-      "max_open_price": 57.47052947052948,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-25T02:17:51.687821+08:00"
+     "shares": 189,
+     "entry": 56.4,
+     "entry_cash": 10690.2596,
+     "entry_date": "2026-12-28",
+     "held": 1,
+     "planned_risk": 427.6104,
+     "stop_pct": 3.0,
+     "target1": 58.5991275275424,
+     "stop": 55.1917751336749
     },
     {
      "code": "2880",
      "name": "華南金",
      "group": "金融",
-     "signal_date": "2026-12-24",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 36.65,
-      "ma20": 40.0675,
-      "max_fill_price": 37.383,
-      "max_open_price": 37.34565434565435,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-25T02:17:51.687821+08:00"
+     "shares": 293,
+     "entry": 36.3,
+     "entry_cash": 10666.535899999999,
+     "entry_date": "2026-12-28",
+     "held": 1,
+     "planned_risk": 426.6614,
+     "stop_pct": 3.0,
+     "target1": 37.71570522669211,
+     "stop": 35.52266608610726
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "2317",
@@ -4779,10 +4768,15 @@
      "date": "2026-12-24",
      "equity": 85714.5608,
      "index": 37271.13
+    },
+    {
+     "date": "2026-12-28",
+     "equity": 85232.7825,
+     "index": 37870.34
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-28",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
