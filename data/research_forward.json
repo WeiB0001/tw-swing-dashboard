@@ -48,24 +48,8 @@
  },
  "books": {
   "individual": {
-   "cash": 52869.68556670998,
+   "cash": 74343.35036670999,
    "positions": [
-    {
-     "code": "6442",
-     "name": "光聖",
-     "group": "其他",
-     "shares": 12,
-     "entry": 872.0,
-     "entry_cash": 10494.464,
-     "entry_date": "2026-12-28",
-     "held": 1,
-     "planned_risk": 419.7786,
-     "stop_pct": 3.0,
-     "target1": 906.0630272532647,
-     "stop": 853.3801337278434,
-     "exit_pending": "淨利觸發",
-     "trigger_date": "2026-12-28"
-    },
     {
      "code": "2409",
      "name": "友達",
@@ -74,30 +58,49 @@
      "entry": 21.0,
      "entry_cash": 10530.499999999998,
      "entry_date": "2026-12-28",
-     "held": 1,
+     "held": 2,
      "planned_risk": 421.22,
      "stop_pct": 3.0,
      "target1": 21.820044718740807,
      "stop": 20.551313600461036
-    },
-    {
-     "code": "6271",
-     "name": "同欣電",
-     "group": "其他",
-     "shares": 52,
-     "entry": 201.0,
-     "entry_cash": 10482.451999999997,
-     "entry_date": "2026-12-28",
-     "held": 1,
-     "planned_risk": 419.2981,
-     "stop_pct": 3.0,
-     "target1": 208.85258300504034,
-     "stop": 196.70890781221766,
-     "exit_pending": "風險停損",
-     "trigger_date": "2026-12-28"
     }
    ],
-   "pending": [],
+   "pending": [
+    {
+     "code": "7750",
+     "name": "新代",
+     "group": "其他",
+     "signal_date": "2026-12-29",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 1605.0,
+      "ma20": 1427.0,
+      "max_fill_price": 1541.16,
+      "max_open_price": 1539.62037962038,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-30T03:37:28.862248+08:00"
+    },
+    {
+     "code": "3029",
+     "name": "零壹",
+     "group": "其他",
+     "signal_date": "2026-12-29",
+     "entry_plan": {
+      "available": true,
+      "reference_price": 170.5,
+      "ma20": 153.825,
+      "max_fill_price": 166.131,
+      "max_open_price": 165.965034965035,
+      "max_premium_pct": 2.0,
+      "max_ma20_bias_pct": 8.0
+     },
+     "entry_approved": true,
+     "published_at": "2026-12-30T03:37:28.862248+08:00"
+    }
+   ],
    "trades": [
     {
      "code": "0052",
@@ -918,6 +921,46 @@
      "delayed_days": 0,
      "planned_risk": 402.8016,
      "trigger_date": "2026-12-23"
+    },
+    {
+     "code": "6442",
+     "name": "光聖",
+     "entry_date": "2026-12-28",
+     "exit_date": "2026-12-29",
+     "entry": 872.0,
+     "exit": 929.0,
+     "shares": 12,
+     "entry_cash": 10494.464,
+     "exit_cash": 11083.441444,
+     "net_pct": 5.612268,
+     "pnl": 588.977444,
+     "success": true,
+     "reason": "淨利觸發",
+     "late_exit": false,
+     "held": 2,
+     "delayed_days": 0,
+     "planned_risk": 419.7786,
+     "trigger_date": "2026-12-28"
+    },
+    {
+     "code": "6271",
+     "name": "同欣電",
+     "entry_date": "2026-12-28",
+     "exit_date": "2026-12-29",
+     "entry": 201.0,
+     "exit": 201.0,
+     "shares": 52,
+     "entry_cash": 10482.451999999997,
+     "exit_cash": 10390.223356,
+     "net_pct": -0.879838,
+     "pnl": -92.228644,
+     "success": false,
+     "reason": "風險停損",
+     "late_exit": false,
+     "held": 2,
+     "delayed_days": 0,
+     "planned_risk": 419.2981,
+     "trigger_date": "2026-12-28"
     }
    ],
    "equity": [
@@ -1200,10 +1243,15 @@
      "date": "2026-12-28",
      "equity": 84313.2605,
      "index": 37870.34
+    },
+    {
+     "date": "2026-12-29",
+     "equity": 84955.6824,
+     "index": 37870.34
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-28",
+   "last_date": "2026-12-29",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1493,7 +1541,7 @@
      "entry": 26.3,
      "entry_cash": 10734.8041,
      "entry_date": "2026-12-21",
-     "held": 5,
+     "held": 6,
      "planned_risk": 429.3922,
      "stop_pct": 3.0,
      "target1": 27.325061570852995,
@@ -1507,7 +1555,7 @@
      "entry": 24.25,
      "entry_cash": 10700.67,
      "entry_date": "2026-12-28",
-     "held": 1,
+     "held": 2,
      "planned_risk": 428.0268,
      "stop_pct": 3.0,
      "target1": 25.195456466770413,
@@ -1521,11 +1569,13 @@
      "entry": 211.0,
      "entry_cash": 10580.55,
      "entry_date": "2026-12-28",
-     "held": 1,
+     "held": 2,
      "planned_risk": 423.222,
      "stop_pct": 3.0,
      "target1": 219.2356147521644,
-     "stop": 206.48800254617703
+     "stop": 206.48800254617703,
+     "exit_pending": "淨利觸發",
+     "trigger_date": "2026-12-29"
     }
    ],
    "pending": [],
@@ -2431,10 +2481,15 @@
      "date": "2026-12-28",
      "equity": 85547.176,
      "index": 37870.34
+    },
+    {
+     "date": "2026-12-29",
+     "equity": 86150.953,
+     "index": 37870.34
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-28",
+   "last_date": "2026-12-29",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2629,7 +2684,7 @@
      "entry": 26.3,
      "entry_cash": 10682.151499999998,
      "entry_date": "2026-12-21",
-     "held": 5,
+     "held": 6,
      "planned_risk": 427.2861,
      "stop_pct": 3.0,
      "target1": 27.32555616155799,
@@ -2643,7 +2698,7 @@
      "entry": 24.25,
      "entry_cash": 10652.1215,
      "entry_date": "2026-12-28",
-     "held": 1,
+     "held": 2,
      "planned_risk": 426.0849,
      "stop_pct": 3.0,
      "target1": 25.19587949426552,
@@ -2657,11 +2712,13 @@
      "entry": 211.0,
      "entry_cash": 10580.55,
      "entry_date": "2026-12-28",
-     "held": 1,
+     "held": 2,
      "planned_risk": 423.222,
      "stop_pct": 3.0,
      "target1": 219.2356147521644,
-     "stop": 206.48800254617703
+     "stop": 206.48800254617703,
+     "exit_pending": "淨利觸發",
+     "trigger_date": "2026-12-29"
     }
    ],
    "pending": [],
@@ -3547,10 +3604,15 @@
      "date": "2026-12-28",
      "equity": 85145.7002,
      "index": 37870.34
+    },
+    {
+     "date": "2026-12-29",
+     "equity": 85750.0749,
+     "index": 37870.34
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-28",
+   "last_date": "2026-12-29",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -3715,7 +3777,7 @@
      "entry": 11.4,
      "entry_cash": 10758.1274,
      "entry_date": "2026-12-23",
-     "held": 3,
+     "held": 4,
      "planned_risk": 430.3251,
      "stop_pct": 3.0,
      "target1": 11.84422897300318,
@@ -3729,7 +3791,7 @@
      "entry": 56.4,
      "entry_cash": 10690.2596,
      "entry_date": "2026-12-28",
-     "held": 1,
+     "held": 2,
      "planned_risk": 427.6104,
      "stop_pct": 3.0,
      "target1": 58.5991275275424,
@@ -3743,7 +3805,7 @@
      "entry": 36.3,
      "entry_cash": 10666.535899999999,
      "entry_date": "2026-12-28",
-     "held": 1,
+     "held": 2,
      "planned_risk": 426.6614,
      "stop_pct": 3.0,
      "target1": 37.71570522669211,
@@ -4773,10 +4835,15 @@
      "date": "2026-12-28",
      "equity": 85232.7825,
      "index": 37870.34
+    },
+    {
+     "date": "2026-12-29",
+     "equity": 85640.3469,
+     "index": 37870.34
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-28",
+   "last_date": "2026-12-29",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
