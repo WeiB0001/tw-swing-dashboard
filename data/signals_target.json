@@ -6712,20 +6712,20 @@
      "regime": "bear"
     },
     {
-     "symbol": "00934",
+     "symbol": "6176",
      "date": "2026-12-29",
      "rank": 13,
-     "ref_price": 26.47,
-     "score": 44.8,
+     "ref_price": 80.7,
+     "score": 44.2,
      "pattern": "強勢但已漲多",
      "regime": "bear"
     },
     {
-     "symbol": "6176",
+     "symbol": "1536",
      "date": "2026-12-29",
      "rank": 14,
-     "ref_price": 80.7,
-     "score": 44.2,
+     "ref_price": 47.25,
+     "score": 37.8,
      "pattern": "強勢但已漲多",
      "regime": "bear"
     },
