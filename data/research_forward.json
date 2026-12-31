@@ -48,7 +48,7 @@
  },
  "books": {
   "individual": {
-   "cash": 74343.35036670999,
+   "cash": 54618.685366709986,
    "positions": [
     {
      "code": "2409",
@@ -58,49 +58,44 @@
      "entry": 21.0,
      "entry_cash": 10530.499999999998,
      "entry_date": "2026-12-28",
-     "held": 3,
+     "held": 4,
      "planned_risk": 421.22,
      "stop_pct": 3.0,
      "target1": 21.820044718740807,
      "stop": 20.551313600461036
-    }
-   ],
-   "pending": [
+    },
     {
      "code": "3665",
      "name": "貿聯-KY",
      "group": "其他",
-     "signal_date": "2026-12-30",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 1205.0,
-      "ma20": 1357.25,
-      "max_fill_price": 1229.1,
-      "max_open_price": 1227.872127872128,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-31T03:01:41.908842+08:00"
+     "shares": 9,
+     "entry": 1165.0,
+     "entry_cash": 10515.485,
+     "entry_date": "2026-12-31",
+     "held": 1,
+     "planned_risk": 420.6194,
+     "stop_pct": 3.0,
+     "target1": 1210.4994273221178,
+     "stop": 1140.1148669007803
     },
     {
      "code": "7750",
      "name": "新代",
      "group": "其他",
-     "signal_date": "2026-12-30",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 1555.0,
-      "ma20": 1437.0,
-      "max_fill_price": 1551.96,
-      "max_open_price": 1550.4095904095907,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-31T03:01:41.908842+08:00"
+     "shares": 6,
+     "entry": 1530.0,
+     "entry_cash": 9209.179999999998,
+     "entry_date": "2026-12-31",
+     "held": 1,
+     "planned_risk": 368.3672,
+     "stop_pct": 3.0,
+     "target1": 1590.6001956486741,
+     "stop": 1498.1388275604254,
+     "exit_pending": "淨利觸發",
+     "trigger_date": "2026-12-31"
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "0052",
@@ -1253,10 +1248,15 @@
      "date": "2026-12-30",
      "equity": 85030.3826,
      "index": 38774.44
+    },
+    {
+     "date": "2026-12-31",
+     "equity": 85793.3394,
+     "index": 39075.91
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -1566,7 +1566,7 @@
    ]
   },
   "composite": {
-   "cash": 64905.67171107004,
+   "cash": 54160.627381070044,
    "positions": [
     {
      "code": "1402",
@@ -1576,7 +1576,7 @@
      "entry": 26.3,
      "entry_cash": 10734.8041,
      "entry_date": "2026-12-21",
-     "held": 7,
+     "held": 8,
      "planned_risk": 429.3922,
      "stop_pct": 3.0,
      "target1": 27.325061570852995,
@@ -1590,32 +1590,28 @@
      "entry": 24.25,
      "entry_cash": 10700.67,
      "entry_date": "2026-12-28",
-     "held": 3,
+     "held": 4,
      "planned_risk": 428.0268,
      "stop_pct": 3.0,
      "target1": 25.195456466770413,
      "stop": 23.730418437038296
-    }
-   ],
-   "pending": [
+    },
     {
      "code": "00878",
      "name": "國泰永續高股息",
      "group": "ETF",
-     "signal_date": "2026-12-30",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 28.42,
-      "ma20": 28.109500000000004,
-      "max_fill_price": 28.988400000000002,
-      "max_open_price": 28.959440559440566,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-31T03:01:41.908842+08:00"
+     "shares": 379,
+     "entry": 28.27,
+     "entry_cash": 10745.044329999999,
+     "entry_date": "2026-12-31",
+     "held": 1,
+     "planned_risk": 429.8018,
+     "stop_pct": 3.0,
+     "target1": 29.31293867496534,
+     "stop": 27.60846901319854
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "0053",
@@ -2548,10 +2544,15 @@
      "date": "2026-12-30",
      "equity": 86049.7093,
      "index": 38774.44
+    },
+    {
+     "date": "2026-12-31",
+     "equity": 86112.4665,
+     "index": 39075.91
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -2736,7 +2737,7 @@
    ]
   },
   "ev_only": {
-   "cash": 64604.99145632,
+   "cash": 53916.54366632,
    "positions": [
     {
      "code": "1402",
@@ -2746,7 +2747,7 @@
      "entry": 26.3,
      "entry_cash": 10682.151499999998,
      "entry_date": "2026-12-21",
-     "held": 7,
+     "held": 8,
      "planned_risk": 427.2861,
      "stop_pct": 3.0,
      "target1": 27.32555616155799,
@@ -2760,32 +2761,28 @@
      "entry": 24.25,
      "entry_cash": 10652.1215,
      "entry_date": "2026-12-28",
-     "held": 3,
+     "held": 4,
      "planned_risk": 426.0849,
      "stop_pct": 3.0,
      "target1": 25.19587949426552,
      "stop": 23.73082896125769
-    }
-   ],
-   "pending": [
+    },
     {
      "code": "00878",
      "name": "國泰永續高股息",
      "group": "ETF",
-     "signal_date": "2026-12-30",
-     "entry_plan": {
-      "available": true,
-      "reference_price": 28.42,
-      "ma20": 28.109500000000004,
-      "max_fill_price": 28.988400000000002,
-      "max_open_price": 28.959440559440566,
-      "max_premium_pct": 2.0,
-      "max_ma20_bias_pct": 8.0
-     },
-     "entry_approved": true,
-     "published_at": "2026-12-31T03:01:41.908842+08:00"
+     "shares": 377,
+     "entry": 28.27,
+     "entry_cash": 10688.447789999998,
+     "entry_date": "2026-12-31",
+     "held": 1,
+     "planned_risk": 427.5379,
+     "stop_pct": 3.0,
+     "target1": 29.313508110405003,
+     "stop": 27.609021618034078
     }
    ],
+   "pending": [],
    "trades": [
     {
      "code": "0053",
@@ -3698,10 +3695,15 @@
      "date": "2026-12-30",
      "equity": 85648.8312,
      "index": 38774.44
+    },
+    {
+     "date": "2026-12-31",
+     "equity": 85711.1003,
+     "index": 39075.91
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
@@ -3866,7 +3868,7 @@
      "entry": 11.4,
      "entry_cash": 10758.1274,
      "entry_date": "2026-12-23",
-     "held": 5,
+     "held": 6,
      "planned_risk": 430.3251,
      "stop_pct": 3.0,
      "target1": 11.84422897300318,
@@ -3880,7 +3882,7 @@
      "entry": 56.4,
      "entry_cash": 10690.2596,
      "entry_date": "2026-12-28",
-     "held": 3,
+     "held": 4,
      "planned_risk": 427.6104,
      "stop_pct": 3.0,
      "target1": 58.5991275275424,
@@ -3894,11 +3896,13 @@
      "entry": 36.3,
      "entry_cash": 10666.535899999999,
      "entry_date": "2026-12-28",
-     "held": 3,
+     "held": 4,
      "planned_risk": 426.6614,
      "stop_pct": 3.0,
      "target1": 37.71570522669211,
-     "stop": 35.52266608610726
+     "stop": 35.52266608610726,
+     "exit_pending": "風險停損",
+     "trigger_date": "2026-12-31"
     }
    ],
    "pending": [],
@@ -4934,10 +4938,15 @@
      "date": "2026-12-30",
      "equity": 85798.2632,
      "index": 38774.44
+    },
+    {
+     "date": "2026-12-31",
+     "equity": 85515.5975,
+     "index": 39075.91
     }
    ],
    "start_index": 49712.04,
-   "last_date": "2026-12-30",
+   "last_date": "2026-12-31",
    "forward_start": "2026-10-06",
    "mode": "research_forward",
    "strategy": {
