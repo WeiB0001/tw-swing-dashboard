@@ -47,12 +47,12 @@
       "bootstrap_block_days": 10,
       "bootstrap_reps": 500
     },
-    "generated_at": "2027-01-01 10:25",
-    "generated_iso": "2027-01-01T10:25:00+08:00",
-    "trade_date": "2027-01-01",
+    "generated_at": "2027-01-02 03:26",
+    "generated_iso": "2027-01-02T03:26:41+08:00",
+    "trade_date": "2027-01-02",
     "run_type": "close",
-    "close_run_at": "2027-01-01 10:25",
-    "ranked_at": "2027-01-01 10:25:00",
+    "close_run_at": "2027-01-02 03:26",
+    "ranked_at": "2027-01-02 03:26:41",
     "applies_to": "2027-01-01",
     "premarket_at": null,
     "data_date": "2026-12-31",
@@ -107,7 +107,7 @@
       "samples": 250,
       "r2": 0.343,
       "beta_nasdaq": 0.289,
-      "beta_sox": 0.261,
+      "beta_sox": 0.262,
       "resid_sd": 1.74
     }
   },
